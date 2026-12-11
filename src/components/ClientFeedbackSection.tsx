@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { SectionHeading } from './ui/Shared';
+import { useEffect, useRef, useState } from "react";
+import { SectionHeading } from "./ui/Shared";
 
 interface Testimonial {
   id: number;
@@ -12,33 +12,33 @@ interface Testimonial {
 const TESTIMONIALS: Testimonial[] = [
   {
     id: 0,
-    name: 'Emily',
-    role: 'Social Media Influencer',
-    avatarSrc: '/assets/f38a6b693a901457.webp',
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatarSrc: "/assets/f38a6b693a901457.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
   {
     id: 1,
-    name: 'Zin Min Khant',
-    role: 'Business Owner',
-    avatarSrc: '/assets/f38a6b693a901457.webp',
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatarSrc: "/assets/f38a6b693a901457.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
   {
     id: 2,
-    name: 'Emily',
-    role: 'Social Media Influencer',
-    avatarSrc: '/assets/097afa946fc47d78.webp',
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatarSrc: "/assets/097afa946fc47d78.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
   {
     id: 3,
-    name: 'Zin Min Khant',
-    role: 'Business Owner',
-    avatarSrc: '/assets/2f83d371921240fa.webp',
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatarSrc: "/assets/2f83d371921240fa.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -46,7 +46,7 @@ const TESTIMONIALS: Testimonial[] = [
 
 // Repeated 3x for seamless infinite desktop carousel sliding
 const DESKTOP_TRACK = [...TESTIMONIALS, ...TESTIMONIALS, ...TESTIMONIALS];
-const TICK_POSITIONS = [17.1, 34.3, 51.5, 68.6, 85.7];
+const TICK_POSITIONS = [25, 50, 75, 100];
 
 function TestimonialCard({
   item,
@@ -61,7 +61,7 @@ function TestimonialCard({
     <div
       onClick={onClick}
       className={`flex w-full shrink-0 cursor-pointer flex-col gap-[12px] transition-opacity duration-500 lg:w-[510px] ${
-        dimmed ? 'opacity-30 hover:opacity-60' : 'opacity-100'
+        dimmed ? "opacity-30 hover:opacity-60" : "opacity-100"
       }`}
     >
       {/* Speech Bubble */}
@@ -75,7 +75,7 @@ function TestimonialCard({
               className="absolute inset-0 rounded-[20px]"
               style={{
                 backgroundImage:
-                  'linear-gradient(180deg, #1a1a1a 29.71%, rgba(26, 26, 26, 0) 75.895%)',
+                  "linear-gradient(180deg, #1a1a1a 29.71%, rgba(26, 26, 26, 0) 75.895%)",
               }}
             />
             <img
@@ -144,21 +144,38 @@ export function ClientFeedbackSection() {
   const [trackIndex, setTrackIndex] = useState(count + 1);
   const [animateTrack, setAnimateTrack] = useState(true);
   const [isPaused, setIsPaused] = useState(false);
-  const touchStartX = useRef<number | null>(null);
+  const [dragOffset, setDragOffset] = useState(0);
+  const [progressAnimate, setProgressAnimate] = useState(true);
+  const dragStartX = useRef<number | null>(null);
+  const twoFingerStartX = useRef<number | null>(null);
+  const twoFingerCurrentX = useRef<number | null>(null);
+  const dragged = useRef(false);
   const barRef = useRef<HTMLDivElement>(null);
 
   const activeIndex = ((trackIndex % count) + count) % count;
-  const progressPercent = TICK_POSITIONS[activeIndex] ?? 34.3;
+  const progressPercent = TICK_POSITIONS[activeIndex] ?? 25;
 
   // Auto-advance through all feedbacks continuously (pauses on hover/touch)
   useEffect(() => {
     if (isPaused) return;
-    const timer = window.setInterval(() => {
+    const timer = window.setTimeout(() => {
       setAnimateTrack(true);
-      setTrackIndex((prev) => prev + 1);
+      setProgressAnimate(true);
+
+      if (activeIndex === count - 1) {
+        setAnimateTrack(false);
+        setProgressAnimate(false);
+        setTrackIndex(count);
+        window.requestAnimationFrame(() => {
+          setAnimateTrack(true);
+          setProgressAnimate(true);
+        });
+      } else {
+        setTrackIndex((prev) => prev + 1);
+      }
     }, 3500);
-    return () => window.clearInterval(timer);
-  }, [isPaused]);
+    return () => window.clearTimeout(timer);
+  }, [activeIndex, isPaused, count]);
 
   // Silently re-center trackIndex into the middle copy [count .. 2*count - 1] after transition
   const handleTransitionEnd = () => {
@@ -190,29 +207,112 @@ export function ClientFeedbackSection() {
     goToLogicalIndex(clamped);
   };
 
-  const handleTouchStart = (e: React.TouchEvent) => {
+  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === "touch") return;
+    dragStartX.current = e.clientX;
+    dragged.current = false;
     setIsPaused(true);
-    touchStartX.current = e.touches[0].clientX;
+    setAnimateTrack(false);
+    setDragOffset(0);
+    e.currentTarget.setPointerCapture?.(e.pointerId);
   };
 
-  const handleTouchEnd = (e: React.TouchEvent) => {
-    if (touchStartX.current !== null) {
-      const delta = e.changedTouches[0].clientX - touchStartX.current;
-      touchStartX.current = null;
-      if (Math.abs(delta) >= 40) {
-        setAnimateTrack(true);
-        setTrackIndex((prev) => (delta < 0 ? prev + 1 : prev - 1));
-      }
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === "touch") return;
+    if (dragStartX.current === null) return;
+    const delta = e.clientX - dragStartX.current;
+    if (Math.abs(delta) > 4) dragged.current = true;
+    setDragOffset(delta);
+  };
+
+  const handlePointerUp = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType === "touch") return;
+    if (dragStartX.current === null) return;
+    const delta = e.clientX - dragStartX.current;
+    dragStartX.current = null;
+    setAnimateTrack(true);
+    setDragOffset(0);
+
+    if (Math.abs(delta) >= 40) {
+      setTrackIndex((prev) => (delta < 0 ? prev + 1 : prev - 1));
     }
+
+    window.setTimeout(() => {
+      dragged.current = false;
+      setIsPaused(false);
+    }, 500);
+  };
+
+  const handlePointerCancel = () => {
+    dragStartX.current = null;
+    dragged.current = false;
+    setAnimateTrack(true);
+    setDragOffset(0);
     setIsPaused(false);
+  };
+
+  const getTouchMidpoint = (touches: {
+    readonly length: number;
+    readonly [index: number]: { readonly clientX: number };
+  }) => {
+    if (touches.length < 2) return null;
+    return (touches[0].clientX + touches[1].clientX) / 2;
+  };
+
+  const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
+    if (e.touches.length !== 2) return;
+    const midpoint = getTouchMidpoint(e.touches);
+    if (midpoint === null) return;
+    twoFingerStartX.current = midpoint;
+    twoFingerCurrentX.current = midpoint;
+    dragged.current = true;
+    setIsPaused(true);
+    setAnimateTrack(false);
+    setDragOffset(0);
+  };
+
+  const handleTouchMove = (e: React.TouchEvent<HTMLDivElement>) => {
+    if (e.touches.length !== 2 || twoFingerStartX.current === null) return;
+    const midpoint = getTouchMidpoint(e.touches);
+    if (midpoint === null) return;
+    e.preventDefault();
+    twoFingerCurrentX.current = midpoint;
+    setDragOffset(midpoint - twoFingerStartX.current);
+  };
+
+  const handleTouchEnd = () => {
+    if (twoFingerStartX.current === null) return;
+    const startX = twoFingerStartX.current;
+    const endX = twoFingerCurrentX.current ?? startX;
+    const delta = endX - startX;
+    twoFingerStartX.current = null;
+    twoFingerCurrentX.current = null;
+
+    setAnimateTrack(true);
+    setDragOffset(0);
+
+    if (Math.abs(delta) >= 40) {
+      setTrackIndex((prev) => (delta < 0 ? prev + 1 : prev - 1));
+    }
+
+    window.setTimeout(() => {
+      dragged.current = false;
+      setIsPaused(false);
+    }, 500);
+  };
+
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      e.preventDefault();
+      setAnimateTrack(true);
+      setTrackIndex((prev) => (e.key === "ArrowRight" ? prev + 1 : prev - 1));
+    }
   };
 
   return (
     <section
       id="testimonials"
       className="relative w-full overflow-hidden py-[64px] lg:py-[72px]"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
       data-node-id="1:11445"
     >
       <div className="flex flex-col items-center gap-[48px] lg:gap-[60px]">
@@ -222,14 +322,17 @@ export function ClientFeedbackSection() {
             className="max-w-[885px]"
             title={
               <>
-                Client feedback on our{' '}
-                <span className="block text-[#ff8a3d]">Cheap SMM Panel Services</span>
+                Client feedback on our{" "}
+                <span className="block text-[#ff8a3d]">
+                  Cheap SMM Panel Services
+                </span>
               </>
             }
             description={
               <p className="max-w-[660px]">
-                Nothing speaks louder than the voices of satisfied customers. At inforisen, we pride
-                ourselves on the positive impacts we&apos;ve made on our clients.
+                Nothing speaks louder than the voices of satisfied customers. At
+                inforisen, we pride ourselves on the positive impacts we&apos;ve
+                made on our clients.
               </p>
             }
           />
@@ -237,26 +340,36 @@ export function ClientFeedbackSection() {
 
         {/* Desktop Continuous Sliding 4-Card Showcase */}
         <div
-          className="relative hidden h-[366px] w-full overflow-hidden lg:block"
+          className="relative hidden h-[366px] w-full touch-pan-y cursor-grab overflow-hidden select-none active:cursor-grabbing lg:block"
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={handlePointerCancel}
+          onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
+          onTouchEnd={handleTouchEnd}
+          onTouchCancel={handlePointerCancel}
           data-node-id="1:11464"
         >
           <div
             onTransitionEnd={handleTransitionEnd}
             className={`absolute left-1/2 top-0 flex gap-[30px] ${
-              animateTrack ? 'transition-transform duration-500 ease-out' : ''
+              animateTrack ? "transition-transform duration-500 ease-out" : ""
             }`}
             style={{
-              transform: `translateX(${-525 - trackIndex * 540}px)`,
+              transform: `translate3d(${-525 - trackIndex * 540 + dragOffset}px, 0, 0)`,
             }}
           >
             {DESKTOP_TRACK.map((item, slotIdx) => {
-              const isCenterPair = slotIdx === trackIndex || slotIdx === trackIndex + 1;
+              const isCenterPair =
+                slotIdx === trackIndex || slotIdx === trackIndex + 1;
               return (
                 <TestimonialCard
                   key={`${item.id}-${slotIdx}`}
                   item={item}
                   dimmed={!isCenterPair}
                   onClick={() => {
+                    if (dragged.current) return;
                     setAnimateTrack(true);
                     setTrackIndex(slotIdx);
                   }}
@@ -268,17 +381,29 @@ export function ClientFeedbackSection() {
 
         {/* Mobile / Tablet Sliding Carousel */}
         <div
-          className="section-container lg:hidden"
+          className="section-container touch-pan-y cursor-grab select-none active:cursor-grabbing lg:hidden"
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={handlePointerCancel}
           onTouchStart={handleTouchStart}
+          onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
+          onTouchCancel={handlePointerCancel}
         >
           <div className="mx-auto w-full max-w-[510px] overflow-hidden">
             <div
-              className="flex transition-transform duration-500 ease-out"
-              style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+              onTransitionEnd={handleTransitionEnd}
+              className={`flex w-full ${animateTrack ? "transition-transform duration-500 ease-out" : ""}`}
+              style={{
+                transform: `translate3d(calc(${(-trackIndex * 100).toFixed(3)}% + ${dragOffset}px), 0, 0)`,
+              }}
             >
-              {TESTIMONIALS.map((item) => (
-                <div key={item.id} className="w-full shrink-0 px-0.5">
+              {DESKTOP_TRACK.map((item, slotIdx) => (
+                <div
+                  key={`${item.id}-${slotIdx}`}
+                  className="w-full shrink-0 px-0.5"
+                >
                   <TestimonialCard item={item} />
                 </div>
               ))}
@@ -297,6 +422,7 @@ export function ClientFeedbackSection() {
             aria-valuemax={count}
             aria-valuenow={activeIndex + 1}
             tabIndex={0}
+            onKeyDown={handleKeyDown}
             className="relative flex h-[24px] w-full cursor-pointer items-center select-none"
             data-node-id="1:11573"
           >
@@ -304,11 +430,11 @@ export function ClientFeedbackSection() {
             <div className="relative h-[10px] w-full overflow-hidden rounded-[5px] bg-[#8c8c8c]/25">
               {/* Gradient Progress Fill */}
               <div
-                className="h-full rounded-[4px] transition-all duration-500 ease-out"
+                className={`h-full rounded-[4px] ${progressAnimate ? "transition-[width] duration-500 ease-out" : ""}`}
                 style={{
                   width: `${progressPercent}%`,
                   backgroundImage:
-                    'linear-gradient(90deg, #4BF2B7 0%, #FF8A3D 42%, #FDF5A6 96%)',
+                    "linear-gradient(90deg, #4BF2B7 0%, #FF8A3D 42%, #FDF5A6 96%)",
                 }}
               />
             </div>
@@ -330,10 +456,11 @@ export function ClientFeedbackSection() {
 
             {/* Glowing Gradient Ring Thumb */}
             <div
-              className="pointer-events-none absolute top-1/2 size-[20px] -translate-x-1/2 -translate-y-1/2 rounded-full p-[4px] transition-all duration-500 ease-out"
+              className={`pointer-events-none absolute top-1/2 size-[20px] -translate-x-1/2 -translate-y-1/2 rounded-full p-[4px] ${progressAnimate ? "transition-[left] duration-500 ease-out" : ""}`}
               style={{
                 left: `${progressPercent}%`,
-                backgroundImage: 'linear-gradient(110deg, #FF7700 0%, #7F60F9 100%)',
+                backgroundImage:
+                  "linear-gradient(110deg, #FF7700 0%, #7F60F9 100%)",
               }}
             >
               <div className="size-full rounded-full bg-black" />
