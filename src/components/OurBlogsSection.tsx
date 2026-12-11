@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { GlowButton, SectionHeading } from './ui/Shared';
 
 interface BlogPost {
@@ -60,6 +60,56 @@ interface OurBlogsSectionProps {
 
 export function OurBlogsSection({ onViewAllBlogs }: OurBlogsSectionProps) {
   const [selectedPost, setSelectedPost] = useState<BlogPost | null>(null);
+  const [isMobileViewport, setIsMobileViewport] = useState(() =>
+    window.matchMedia('(max-width: 767px)').matches,
+  );
+  const [focusedPostId, setFocusedPostId] = useState<string | null>(null);
+
+  useEffect(() => {
+    const mobileViewport = window.matchMedia('(max-width: 767px)');
+    const updateViewport = (event: MediaQueryListEvent) => {
+      setIsMobileViewport(event.matches);
+      if (!event.matches) {
+        setFocusedPostId(null);
+      }
+    };
+    mobileViewport.addEventListener('change', updateViewport);
+
+    return () => mobileViewport.removeEventListener('change', updateViewport);
+  }, []);
+
+  useEffect(() => {
+    if (!isMobileViewport) {
+      return;
+    }
+
+    const visibleRatios = new Map<string, number>();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const postId = (entry.target as HTMLElement).dataset.blogPostId;
+          if (postId) {
+            visibleRatios.set(postId, entry.isIntersecting ? entry.intersectionRatio : 0);
+          }
+        });
+
+        const mostVisiblePost = [...visibleRatios.entries()].reduce<
+          [string, number] | null
+        >((mostVisible, current) => (current[1] > (mostVisible?.[1] ?? 0) ? current : mostVisible), null);
+
+        setFocusedPostId(
+          mostVisiblePost && mostVisiblePost[1] > 0.5 ? mostVisiblePost[0] : null,
+        );
+      },
+      { threshold: [0, 0.5, 0.75, 1] },
+    );
+
+    document.querySelectorAll<HTMLElement>('[data-blog-post-id]').forEach((card) => {
+      observer.observe(card);
+    });
+
+    return () => observer.disconnect();
+  }, [isMobileViewport]);
 
   return (
     <section
@@ -92,7 +142,22 @@ export function OurBlogsSection({ onViewAllBlogs }: OurBlogsSectionProps) {
           {BLOG_POSTS.map((post) => (
             <article
               key={post.id}
-              className="group relative flex w-full flex-col items-start gap-[24px] rounded-[24px] border border-transparent p-[16px] transition-all duration-300 ease-out hover:border-[#ff8a3d]/70 hover:bg-white/[0.03]"
+              data-blog-post-id={post.id}
+              role="button"
+              tabIndex={0}
+              aria-label={`Read more: ${post.title}`}
+              onClick={() => setSelectedPost(post)}
+              onKeyDown={(event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                  event.preventDefault();
+                  setSelectedPost(post);
+                }
+              }}
+              className={`group relative flex w-full cursor-pointer flex-col items-start gap-[24px] rounded-[24px] border p-[16px] transition-all duration-300 ease-out hover:border-[#ff8a3d]/70 hover:bg-white/[0.03] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff8a3d] ${
+                focusedPostId === post.id
+                  ? 'border-[#ff8a3d]/70 bg-white/[0.03]'
+                  : 'border-transparent'
+              }`}
             >
               {/* Rounded Thumbnail Card with Category Pill */}
               <div className="relative aspect-[446/326] w-full overflow-hidden rounded-[20px] bg-[#09090B]">
@@ -126,18 +191,14 @@ export function OurBlogsSection({ onViewAllBlogs }: OurBlogsSectionProps) {
                   </p>
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => setSelectedPost(post)}
-                  className="inline-flex cursor-pointer items-center gap-[8px] font-geist text-[16px] font-semibold leading-[1.5] text-[#ff8a3d] transition-opacity hover:opacity-85"
-                >
+                <span className="inline-flex items-center gap-[8px] font-geist text-[16px] font-semibold leading-[1.5] text-[#ff8a3d] transition-opacity group-hover:opacity-85">
                   <span>Read More</span>
                   <img
                     alt=""
                     src="/assets/fa9ea1af790f11e5.svg"
                     className="size-[16px] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   />
-                </button>
+                </span>
               </div>
             </article>
           ))}
