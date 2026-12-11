@@ -79,7 +79,7 @@ export function FaqSection({ onContactUs }: FaqSectionProps) {
           <div className="relative size-full overflow-hidden">
             <img
               alt=""
-              src="/assets/419b324e527dd859.webp"
+              src="/assets/sections/faq/background.webp"
               className="size-full object-cover object-center lg:absolute lg:left-[-8.03%] lg:top-[-39.76%] lg:h-[171.09%] lg:w-[138.61%] lg:max-w-none"
             />
             <div className="absolute inset-0 bg-[#000000d9]" />
@@ -179,14 +179,14 @@ export function FaqSection({ onContactUs }: FaqSectionProps) {
                   >
                     <img
                       alt=""
-                      src="/assets/40e0cc11aafa0c2f.svg"
+                      src="/assets/sections/faq/accordion-minus.svg"
                       className={`absolute size-[16px] transition-all duration-300 ease-out ${
                         isOpen ? 'rotate-0 opacity-100' : '-rotate-90 opacity-0'
                       }`}
                     />
                     <img
                       alt=""
-                      src="/assets/0448472e6e14322d.svg"
+                      src="/assets/sections/faq/accordion-plus.svg"
                       className={`absolute size-[16px] transition-all duration-300 ease-out ${
                         isOpen ? 'rotate-90 opacity-0' : 'rotate-0 opacity-100'
                       }`}

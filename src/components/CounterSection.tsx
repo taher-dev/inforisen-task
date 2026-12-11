@@ -14,7 +14,7 @@ const TOP_ROW_STATS: StatCardData[] = [
   {
     label: 'Total active users',
     value: '13,485',
-    iconSrc: '/assets/counter/active-users.svg',
+    iconSrc: '/assets/sections/counter/active-users.svg',
     iconWrapperClass: 'h-[50px] w-[62px]',
     iconInnerClass: 'inset-[9.37%_4.22%_19.89%_2.87%]',
     capitalizeLabel: true,
@@ -22,21 +22,21 @@ const TOP_ROW_STATS: StatCardData[] = [
   {
     label: 'Total Services',
     value: '4,298',
-    iconSrc: '/assets/counter/services.svg',
+    iconSrc: '/assets/sections/counter/services.svg',
     iconWrapperClass: 'size-[50px]',
     flipped: true,
   },
   {
     label: 'Total Users',
     value: '13,590',
-    iconSrc: '/assets/counter/users.svg',
+    iconSrc: '/assets/sections/counter/users.svg',
     iconWrapperClass: 'size-[50px]',
     iconInnerClass: 'inset-[9.37%_5.21%_19.89%_5.21%]',
   },
   {
     label: 'Total Orders',
     value: '13,90,199',
-    iconSrc: '/assets/counter/orders.svg',
+    iconSrc: '/assets/sections/counter/orders.svg',
     iconWrapperClass: 'size-[50px]',
     iconInnerClass: 'inset-[0_10.72%]',
     flipped: true,
@@ -47,7 +47,7 @@ const BOTTOM_ROW_STATS: StatCardData[] = [
   {
     label: 'Total completed orders',
     value: '11,09,869',
-    iconSrc: '/assets/counter/completed-orders.svg',
+    iconSrc: '/assets/sections/counter/completed-orders.svg',
     iconWrapperClass: 'size-[50px]',
     iconInnerClass: 'inset-[4.68%_4.73%_4.68%_4.69%]',
     capitalizeLabel: true,
@@ -55,7 +55,7 @@ const BOTTOM_ROW_STATS: StatCardData[] = [
   {
     label: 'Total Ticket',
     value: '10,561',
-    iconSrc: '/assets/counter/support-tickets.svg',
+    iconSrc: '/assets/sections/counter/support-tickets.svg',
     iconWrapperClass: 'size-[50px]',
     iconInnerClass: 'inset-[8.37%_2.08%_8.33%_2.08%]',
     flipped: true,
@@ -135,7 +135,7 @@ export function CounterSection() {
         <div className="absolute inset-[-8.16%_-8.3%_-8.18%_-8.33%]">
           <img
             alt=""
-            src="/assets/counter/side-flares.svg"
+            src="/assets/sections/counter/side-flares.svg"
             className="block size-full max-w-none"
           />
         </div>

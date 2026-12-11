@@ -5,14 +5,14 @@ interface GlobalGrowthSectionProps {
 }
 
 const DECORATIVE_STARS = [
-  { src: '/assets/global-growth/orange-star-14.svg', className: 'left-[996px] top-[25px] size-[14px]' },
-  { src: '/assets/global-growth/orange-star-21.svg', className: 'left-[127px] top-[328px] size-[21px]' },
-  { src: '/assets/global-growth/orange-star-56.svg', className: 'left-[495px] top-[300px] size-[56px]' },
-  { src: '/assets/global-growth/orange-star-28.svg', className: 'left-[738.94px] top-[189px] size-[28px]' },
-  { src: '/assets/global-growth/orange-star-16.svg', className: 'left-[249.09px] top-[98.09px] size-[15.82px]' },
-  { src: '/assets/global-growth/orange-star-28.svg', className: 'left-[1133px] top-[272px] size-[28px]' },
-  { src: '/assets/global-growth/orange-star-14.svg', className: 'left-[1427.84px] top-[173px] size-[14px]' },
-  { src: '/assets/global-growth/orange-star-14.svg', className: 'left-[1780px] top-[106px] size-[14px]' },
+  { src: '/assets/sections/global-growth/orange-star-14.svg', className: 'left-[996px] top-[25px] size-[14px]' },
+  { src: '/assets/sections/global-growth/orange-star-21.svg', className: 'left-[127px] top-[328px] size-[21px]' },
+  { src: '/assets/sections/global-growth/orange-star-56.svg', className: 'left-[495px] top-[300px] size-[56px]' },
+  { src: '/assets/sections/global-growth/orange-star-28.svg', className: 'left-[738.94px] top-[189px] size-[28px]' },
+  { src: '/assets/sections/global-growth/orange-star-16.svg', className: 'left-[249.09px] top-[98.09px] size-[15.82px]' },
+  { src: '/assets/sections/global-growth/orange-star-28.svg', className: 'left-[1133px] top-[272px] size-[28px]' },
+  { src: '/assets/sections/global-growth/orange-star-14.svg', className: 'left-[1427.84px] top-[173px] size-[14px]' },
+  { src: '/assets/sections/global-growth/orange-star-14.svg', className: 'left-[1780px] top-[106px] size-[14px]' },
 ];
 
 export function GlobalGrowthSection({ onGetInTouch }: GlobalGrowthSectionProps) {

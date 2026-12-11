@@ -19,7 +19,7 @@ interface StepItem {
 const STEPS: StepItem[] = [
   {
     id: 'step-1',
-    badgeSrc: '/assets/7027b6b647b62206.svg',
+    badgeSrc: '/assets/sections/how-to-use/step-1.svg',
     badgeTopClass: 'top-[35px]',
     badgeIconClass: 'size-[24.39px]',
     title: 'Sign Up',
@@ -30,7 +30,7 @@ const STEPS: StepItem[] = [
   },
   {
     id: 'step-2',
-    badgeSrc: '/assets/927d1e89e14db871.svg',
+    badgeSrc: '/assets/sections/how-to-use/step-2.svg',
     badgeTopClass: 'top-[40px]',
     badgeIconClass: 'size-[24px]',
     title: 'Add Funds',
@@ -41,7 +41,7 @@ const STEPS: StepItem[] = [
   },
   {
     id: 'step-3',
-    badgeSrc: '/assets/9ea3577e4d40b575.svg',
+    badgeSrc: '/assets/sections/how-to-use/step-3.svg',
     badgeTopClass: 'top-[40px]',
     badgeIconClass: 'size-[24px]',
     title: 'Browse Our Services',
@@ -52,7 +52,7 @@ const STEPS: StepItem[] = [
   },
   {
     id: 'step-4',
-    badgeSrc: '/assets/82a160341810aa89.svg',
+    badgeSrc: '/assets/sections/how-to-use/step-4-5.svg',
     badgeTopClass: 'top-[40px]',
     badgeIconClass: 'size-[24px]',
     title: 'Place Your Order',
@@ -62,7 +62,7 @@ const STEPS: StepItem[] = [
   },
   {
     id: 'step-5',
-    badgeSrc: '/assets/82a160341810aa89.svg',
+    badgeSrc: '/assets/sections/how-to-use/step-4-5.svg',
     badgeTopClass: 'top-[40px]',
     badgeIconClass: 'size-[24px]',
     title: 'Get Result',
@@ -99,7 +99,7 @@ export function HowToUseSection({ onOpenSignUp }: HowToUseSectionProps) {
         <div className="relative size-full overflow-hidden">
           <img
             alt=""
-            src="/assets/e1aba7e0aa2feb8e.svg"
+            src="/assets/shared/backgrounds/world-map.svg"
             className="absolute left-1/2 top-[-120px] h-[960px] w-[1920px] -translate-x-1/2 opacity-55"
           />
           <svg
@@ -169,7 +169,7 @@ export function HowToUseSection({ onOpenSignUp }: HowToUseSectionProps) {
                 >
                   <img
                     alt=""
-                    src="/assets/cb495b914e08c195.svg"
+                    src="/assets/sections/how-to-use/card-geometric-overlay.svg"
                     className="block size-full max-w-none"
                   />
                 </div>
@@ -186,7 +186,7 @@ export function HowToUseSection({ onOpenSignUp }: HowToUseSectionProps) {
                 <div className="relative z-10">
                   {step.primaryCta ? (
                     <GlowButton
-                      iconSrc="/assets/847c8ee5599b5e85.svg"
+                      iconSrc="/assets/shared/icons/account-action.svg"
                       onClick={() => handleStepAction(step)}
                       className="px-[28px]"
                     >

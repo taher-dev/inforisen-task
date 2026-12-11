@@ -95,7 +95,7 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
             data-node-id="1:12119"
           >
             <img
-              src="/assets/9dc49cea9a2df83f.svg"
+              src="/assets/shared/icons/header-account.svg"
               alt=""
               className="h-[16px] w-[16px] shrink-0"
             />
@@ -115,7 +115,7 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
                 <div className="relative h-[32px] w-[62px] overflow-hidden">
                   <img
                     alt=""
-                    src="/assets/4bf3a17ac057487c.webp"
+                    src="/assets/sections/header/theme-toggle-sky.webp"
                     className="absolute left-0 top-[-136.3%] h-[346.67%] w-full max-w-none"
                   />
                 </div>
@@ -130,7 +130,7 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
               <div className="absolute inset-[-17.12%_-34.25%_-51.37%_-34.25%]">
                 <img
                   alt=""
-                  src="/assets/f2e7196905553586.webp"
+                  src="/assets/sections/header/theme-toggle-sun.webp"
                   className="block size-full max-w-none"
                   width={47.179}
                   height={47.179}

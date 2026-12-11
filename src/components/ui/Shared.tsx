@@ -20,11 +20,11 @@ export function SectionTag({ children, className = '' }: SectionTagProps) {
 export function SparklingStars() {
   return (
     <div className="flex items-center gap-[2px]">
-      <img alt="" src="/assets/9521e15d993465c9.svg" className="size-[10px] shrink-0" />
-      <img alt="" src="/assets/46d425c24cecf3f8.svg" className="size-[20px] shrink-0" />
-      <img alt="" src="/assets/4832a2adb24bcaa3.svg" className="size-[30px] shrink-0" />
-      <img alt="" src="/assets/46d425c24cecf3f8.svg" className="size-[20px] shrink-0" />
-      <img alt="" src="/assets/9521e15d993465c9.svg" className="size-[10px] shrink-0" />
+      <img alt="" src="/assets/shared/icons/sparkle-small.svg" className="size-[10px] shrink-0" />
+      <img alt="" src="/assets/shared/icons/sparkle-medium.svg" className="size-[20px] shrink-0" />
+      <img alt="" src="/assets/shared/icons/sparkle-large.svg" className="size-[30px] shrink-0" />
+      <img alt="" src="/assets/shared/icons/sparkle-medium.svg" className="size-[20px] shrink-0" />
+      <img alt="" src="/assets/shared/icons/sparkle-small.svg" className="size-[10px] shrink-0" />
     </div>
   );
 }
@@ -95,7 +95,7 @@ export function GlowButton({
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 rounded-[12px] bg-top-left opacity-40 mix-blend-plus-lighter"
         style={{
-          backgroundImage: 'url("/assets/ef2e9eb9be411c98.webp")',
+          backgroundImage: 'url("/assets/shared/textures/button-highlight.webp")',
           backgroundSize: '307.2px 307.2px',
         }}
       />
@@ -109,7 +109,7 @@ export function GlowButton({
       <span className="relative z-10 leading-[1.5] whitespace-nowrap">{children}</span>
       {showArrow && (
         <img
-          src="/assets/0e23cb8caf974f40.svg"
+          src="/assets/shared/icons/arrow-up-right.svg"
           alt=""
           className="relative z-10 h-[16px] w-[16px] shrink-0"
         />
@@ -141,7 +141,7 @@ export function OutlineButton({
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 rounded-[12px] bg-top-left opacity-40 mix-blend-plus-lighter"
         style={{
-          backgroundImage: 'url("/assets/ef2e9eb9be411c98.webp")',
+          backgroundImage: 'url("/assets/shared/textures/button-highlight.webp")',
           backgroundSize: '307.2px 307.2px',
         }}
       />
@@ -258,7 +258,7 @@ export function AuthModal({ mode, onClose, onSwitchMode }: AuthModalProps) {
 
             <GlowButton
               type="submit"
-              iconSrc="/assets/847c8ee5599b5e85.svg"
+              iconSrc="/assets/shared/icons/account-action.svg"
               className="w-full"
             >
               {isSignIn ? 'Sign In' : 'Create An Account'}

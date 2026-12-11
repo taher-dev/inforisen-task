@@ -75,7 +75,7 @@ export function WhoCanBenefitSection({ onAction }: WhoCanBenefitSectionProps) {
         >
           <img
             alt=""
-            src="/assets/0c02c50a178d2dd2.svg"
+            src="/assets/sections/who-can-benefit/wave-contour.svg"
             className="block size-full max-w-none"
           />
         </div>
@@ -174,14 +174,14 @@ export function WhoCanBenefitSection({ onAction }: WhoCanBenefitSectionProps) {
                   >
                     <img
                       alt=""
-                      src="/assets/40e0cc11aafa0c2f.svg"
+                      src="/assets/sections/faq/accordion-minus.svg"
                       className={`absolute size-[16px] transition-all duration-300 ease-out ${
                         isOpen ? 'rotate-0 opacity-100' : '-rotate-90 opacity-0'
                       }`}
                     />
                     <img
                       alt=""
-                      src="/assets/0448472e6e14322d.svg"
+                      src="/assets/sections/faq/accordion-plus.svg"
                       className={`absolute size-[16px] transition-all duration-300 ease-out ${
                         isOpen ? 'rotate-90 opacity-0' : 'rotate-0 opacity-100'
                       }`}

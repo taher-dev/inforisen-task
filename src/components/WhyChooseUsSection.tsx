@@ -16,7 +16,7 @@ export function WhyChooseUsSection() {
         <div className="absolute left-1/2 top-1/2 size-[max(140vw,2246px)] -translate-x-1/2 -translate-y-1/2">
           <img
             alt=""
-            src="/assets/703b228673785238.svg"
+            src="/assets/sections/why-choose-us/starburst-glow.svg"
             className="block size-full max-w-none"
           />
         </div>
@@ -42,7 +42,7 @@ export function WhyChooseUsSection() {
           >
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.webp"
+              src="/assets/shared/backgrounds/review-card-texture.webp"
               className="pointer-events-none absolute inset-0 size-full rounded-[20px] object-cover opacity-5 mix-blend-overlay"
             />
             <div className="pointer-events-none absolute left-[-141.58px] top-[15.45px] flex h-[363.094px] w-[408.946px] items-center justify-center">
@@ -51,7 +51,7 @@ export function WhyChooseUsSection() {
                   <div className="absolute inset-[-4.35%_-22.73%]">
                     <img
                       alt=""
-                      src="/assets/65e5c90a35152ebf.svg"
+                      src="/assets/sections/why-choose-us/google-card-beam.svg"
                       className="block size-full max-w-none"
                     />
                   </div>
@@ -63,7 +63,7 @@ export function WhyChooseUsSection() {
                 <div className="absolute inset-[-2.68%_-1.84%_-8.03%_-1.84%]">
                   <img
                     alt="Google"
-                    src="/assets/d1f58033432ba29f.svg"
+                    src="/assets/sections/why-choose-us/google-logo.svg"
                     className="block size-full max-w-none"
                   />
                 </div>
@@ -72,7 +72,7 @@ export function WhyChooseUsSection() {
             <div className="absolute left-1/2 top-[147px] h-[32px] w-[176px] -translate-x-1/2">
               <img
                 alt="5 out of 5 stars"
-                src="/assets/fb35ab6c519e4b32.svg"
+                src="/assets/sections/why-choose-us/five-stars.svg"
                 className="block size-full max-w-none"
               />
             </div>
@@ -85,7 +85,7 @@ export function WhyChooseUsSection() {
           >
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.webp"
+              src="/assets/shared/backgrounds/review-card-texture.webp"
               className="pointer-events-none absolute inset-0 size-full rounded-[20px] object-cover opacity-5 mix-blend-overlay"
             />
             <div className="pointer-events-none absolute left-1/2 top-[32px] flex h-[460px] w-[88px] -translate-x-1/2 items-center justify-center">
@@ -94,7 +94,7 @@ export function WhyChooseUsSection() {
                   <div className="absolute inset-[-4.35%_-22.73%]">
                     <img
                       alt=""
-                      src="/assets/b9cf86c46fa523b6.svg"
+                      src="/assets/sections/why-choose-us/trustpilot-card-beam.svg"
                       className="block size-full max-w-none"
                     />
                   </div>
@@ -104,14 +104,14 @@ export function WhyChooseUsSection() {
             <div className="absolute left-1/2 top-[55px] h-[62px] w-[268px] -translate-x-1/2">
               <img
                 alt="Trustpilot"
-                src="/assets/226e7d828bf9ddb2.svg"
+                src="/assets/sections/why-choose-us/trustpilot-logo.svg"
                 className="block size-full max-w-none"
               />
             </div>
             <div className="absolute left-1/2 top-[147px] h-[32px] w-[176px] -translate-x-1/2">
               <img
                 alt="5 out of 5 stars"
-                src="/assets/fb35ab6c519e4b32.svg"
+                src="/assets/sections/why-choose-us/five-stars.svg"
                 className="block size-full max-w-none"
               />
             </div>
@@ -124,7 +124,7 @@ export function WhyChooseUsSection() {
           >
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.webp"
+              src="/assets/shared/backgrounds/review-card-texture.webp"
               className="pointer-events-none absolute inset-0 size-full rounded-[20px] object-cover opacity-5 mix-blend-overlay"
             />
             <div className="pointer-events-none absolute left-[177.69px] top-[15.45px] flex h-[363.094px] w-[408.946px] items-center justify-center">
@@ -133,7 +133,7 @@ export function WhyChooseUsSection() {
                   <div className="absolute inset-[-4.35%_-22.73%]">
                     <img
                       alt=""
-                      src="/assets/2a2535f3d29fcb31.svg"
+                      src="/assets/sections/why-choose-us/facebook-card-beam.svg"
                       className="block size-full max-w-none"
                     />
                   </div>
@@ -144,7 +144,7 @@ export function WhyChooseUsSection() {
               <div className="absolute inset-[0.03%_0_-0.09%_0]">
                 <img
                   alt="Facebook"
-                  src="/assets/3b431e23a981efdf.svg"
+                  src="/assets/sections/why-choose-us/facebook-logo.svg"
                   className="block size-full max-w-none"
                 />
               </div>
@@ -152,7 +152,7 @@ export function WhyChooseUsSection() {
             <div className="absolute left-1/2 top-[147px] h-[32px] w-[176px] -translate-x-1/2">
               <img
                 alt="5 out of 5 stars"
-                src="/assets/fb35ab6c519e4b32.svg"
+                src="/assets/sections/why-choose-us/five-stars.svg"
                 className="block size-full max-w-none"
               />
             </div>

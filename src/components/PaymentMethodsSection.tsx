@@ -16,49 +16,49 @@ const ORBIT_BADGES: OrbitBadge[] = [
   {
     name: 'Nexus Pay',
     containerClass: 'left-[659px] top-[180px]',
-    iconSrc: '/assets/2e50b36e532f0ca2.webp',
+    iconSrc: '/assets/sections/payment-methods/nexus-pay.webp',
     iconClass: 'left-[15px] top-[15px] size-[50px] object-cover',
   },
   {
     name: 'UnionPay',
     containerClass: 'left-[659px] top-[428px]',
-    iconSrc: '/assets/f1002f35b6294099.svg',
+    iconSrc: '/assets/sections/payment-methods/unionpay.svg',
     iconClass: 'left-[15px] top-[15px] size-[50px]',
   },
   {
     name: 'Mastercard',
     containerClass: 'left-[1046px] top-[92px]',
-    iconSrc: '/assets/c104b629e7e6bdc9.svg',
+    iconSrc: '/assets/sections/payment-methods/mastercard.svg',
     iconClass: 'left-[15px] top-[25px] h-[30px] w-[50px]',
   },
   {
     name: 'American Express',
     containerClass: 'left-[290px] top-[92px]',
-    iconSrc: '/assets/915b4ff74bbea20f.svg',
+    iconSrc: '/assets/sections/payment-methods/american-express.svg',
     iconClass: 'left-[15px] top-[15px] size-[50px]',
   },
   {
     name: 'Visa',
     containerClass: 'left-[124px] top-[353px]',
-    iconSrc: '/assets/ddb9f3075a50729a.svg',
+    iconSrc: '/assets/sections/payment-methods/visa.svg',
     iconClass: 'left-[10px] top-[26px] h-[33px] w-[60px]',
   },
   {
     name: 'Upay',
     containerClass: 'left-[1216px] top-[353px]',
-    iconSrc: '/assets/cdc0e3cb0a10aabd.webp',
+    iconSrc: '/assets/shared/payments/upay.webp',
     iconClass: 'left-[15px] top-[15px] size-[50px] object-cover',
   },
   {
     name: 'bKash',
     containerClass: 'left-[436px] top-[289px]',
-    iconSrc: '/assets/b7ea1b0afcf6c730.svg',
+    iconSrc: '/assets/sections/payment-methods/bkash.svg',
     iconClass: 'left-[10px] top-[26px] h-[27px] w-[60px]',
   },
   {
     name: 'Nagad',
     containerClass: 'left-[882px] top-[293px]',
-    iconSrc: '/assets/a8712c709586e09b.svg',
+    iconSrc: '/assets/sections/payment-methods/nagad.svg',
     iconClass: 'left-[10px] top-[20px] h-[40px] w-[60px]',
   },
 ];
@@ -154,7 +154,7 @@ export function PaymentMethodsSection({ onCreateAccount }: PaymentMethodsSection
             >
               <img
                 alt=""
-                src="/assets/3d8e90d2bfdf656b.svg"
+                src="/assets/sections/payment-methods/orbit-rings.svg"
                 className="block size-full max-w-none"
               />
             </div>
@@ -183,7 +183,7 @@ export function PaymentMethodsSection({ onCreateAccount }: PaymentMethodsSection
                 <div className="absolute inset-[-17.5%_-18.75%_-18.75%_-17.5%]">
                   <img
                     alt=""
-                    src="/assets/b5040f0e04e1c698.svg"
+                    src="/assets/sections/payment-methods/orb-glow.svg"
                     className="block size-full max-w-none"
                   />
                 </div>

@@ -15,7 +15,7 @@ const FEATURE_CARDS: FeatureCard[] = [
     title: 'API Integration',
     description:
       'Our SMM panel API runs on REST with JSON response, free for all accounts, no separate signup needed. Resellers and developers can place orders, check live order status, pull the full service list, manage refills, cancel orders, and check account balance, all programmatically. Connect once and automate everything from a single integration.',
-    iconSrc: '/assets/52a8a38b85ec1e67.webp',
+    iconSrc: '/assets/sections/key-features/api-integration.webp',
     iconClass: 'size-[80px]',
   },
   {
@@ -23,7 +23,7 @@ const FEATURE_CARDS: FeatureCard[] = [
     title: 'Mass Order',
     description:
       'Stop placing orders one by one. With mass ordering, you submit everything in a single go, multiple links, multiple platforms, and no volume limit. Every mass order runs at wholesale pricing, so the bigger your campaign. The more you order, the more you save.',
-    iconSrc: '/assets/93fb85f831ba36fc.webp',
+    iconSrc: '/assets/sections/key-features/mass-order.webp',
     iconClass: 'size-[70px]',
   },
   {
@@ -31,7 +31,7 @@ const FEATURE_CARDS: FeatureCard[] = [
     title: 'Drip Feed System',
     description:
       'Our panel automatically detects order size and delivers gradually, with no manual setup needed. Larger orders trigger drip feed by default, spreading delivery over time so growth looks natural and avoids sudden spikes that could flag your account. Available across most services on the panel.',
-    iconSrc: '/assets/db3d9d9fc04c58ec.webp',
+    iconSrc: '/assets/sections/key-features/drip-feed.webp',
     iconClass: 'h-[71px] w-[80px]',
   },
 ];
@@ -105,7 +105,7 @@ export function KeyFeaturesSection({ id = 'features' }: KeyFeaturesSectionProps)
         <div className="absolute inset-[-21.88%_-26.04%]">
           <img
             alt=""
-            src="/assets/56eefe0259b7f82b.svg"
+            src="/assets/sections/key-features/radial-glow.svg"
             className="block size-full max-w-none"
           />
         </div>
@@ -163,7 +163,7 @@ export function KeyFeaturesSection({ id = 'features' }: KeyFeaturesSectionProps)
                         >
                           <img
                             alt=""
-                            src="/assets/481cc7d4e89b501f.svg"
+                            src="/assets/sections/key-features/card-backdrop.svg"
                             className="block size-full max-w-none"
                           />
                         </div>
@@ -205,14 +205,14 @@ export function KeyFeaturesSection({ id = 'features' }: KeyFeaturesSectionProps)
             <div className="relative size-[14px]">
               <img
                 alt=""
-                src="/assets/4f562fd0e45d8434.svg"
+                src="/assets/sections/key-features/carousel-arrow.svg"
                 className={`block size-full max-w-none -scale-y-100 transition-opacity duration-150 group-hover:opacity-0 group-active:opacity-0 ${
                   pressedArrow === 'prev' ? 'opacity-0' : 'opacity-100'
                 }`}
               />
               <img
                 alt=""
-                src="/assets/a7a22424ddaff752.svg"
+                src="/assets/sections/key-features/carousel-arrow-active.svg"
                 className={`absolute inset-0 block size-full max-w-none -scale-y-100 transition-opacity duration-150 group-hover:opacity-100 group-active:opacity-100 ${
                   pressedArrow === 'prev' ? 'opacity-100' : 'opacity-0'
                 }`}
@@ -234,14 +234,14 @@ export function KeyFeaturesSection({ id = 'features' }: KeyFeaturesSectionProps)
             <div className="relative size-[14px]">
               <img
                 alt=""
-                src="/assets/4f562fd0e45d8434.svg"
+                src="/assets/sections/key-features/carousel-arrow.svg"
                 className={`block size-full max-w-none rotate-180 transition-opacity duration-150 group-hover:opacity-0 group-active:opacity-0 ${
                   pressedArrow === 'next' ? 'opacity-0' : 'opacity-100'
                 }`}
               />
               <img
                 alt=""
-                src="/assets/a7a22424ddaff752.svg"
+                src="/assets/sections/key-features/carousel-arrow-active.svg"
                 className={`absolute inset-0 block size-full max-w-none rotate-180 transition-opacity duration-150 group-hover:opacity-100 group-active:opacity-100 ${
                   pressedArrow === 'next' ? 'opacity-100' : 'opacity-0'
                 }`}

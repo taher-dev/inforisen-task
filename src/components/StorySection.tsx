@@ -24,7 +24,7 @@ export function StorySection({ onOpenSignUp }: StorySectionProps) {
           <div className="absolute inset-[-8.24%_-4.1%_-2.17%_-4.26%]">
             <img
               alt=""
-              src="/assets/3dac13b87ef83de0.svg"
+              src="/assets/sections/story/light-rays.svg"
               className="block size-full max-w-none"
             />
           </div>
@@ -71,7 +71,7 @@ export function StorySection({ onOpenSignUp }: StorySectionProps) {
           />
 
           <GlowButton
-            iconSrc="/assets/847c8ee5599b5e85.svg"
+            iconSrc="/assets/shared/icons/account-action.svg"
             onClick={onOpenSignUp}
             className="px-[28px]"
           >
@@ -87,7 +87,7 @@ export function StorySection({ onOpenSignUp }: StorySectionProps) {
           <div className="relative aspect-[600/580] w-full max-w-[600px]">
             <img
               alt="Inforisen trusted growth emblem"
-              src="/assets/1b45a5b483e5615c.svg"
+              src="/assets/sections/story/trusted-growth-emblem.svg"
               className="block size-full max-w-none"
             />
           </div>

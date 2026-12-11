@@ -45,10 +45,10 @@ const COUNTRY_ITEMS: CountryItem[] = [
 ];
 
 const COUNTRY_FLAGS = [
-  { name: 'USA', src: '/assets/1be2845cd8f04262.webp' },
-  { name: 'India', src: '/assets/60fcbb47da507fbc.webp' },
-  { name: 'Bangladesh', src: '/assets/6b847ba9061738d8.webp' },
-  { name: 'UK', src: '/assets/76de7a35ffd934ce.webp' },
+  { name: 'USA', src: '/assets/sections/countries/usa-flag.webp' },
+  { name: 'India', src: '/assets/sections/countries/india-flag.webp' },
+  { name: 'Bangladesh', src: '/assets/sections/countries/bangladesh-flag.webp' },
+  { name: 'UK', src: '/assets/sections/countries/uk-flag.webp' },
 ];
 
 const TIMELINE_WIDTH = 1400;
@@ -127,7 +127,7 @@ export function CountriesSection() {
               <div className="absolute inset-[-0.37%_0]">
                 <img
                   alt=""
-                  src="/assets/14598c1ddd1778de.svg"
+                  src="/assets/sections/countries/timeline-connector.svg"
                   className="block size-full max-w-none"
                 />
               </div>

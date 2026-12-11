@@ -14,7 +14,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 0,
     name: "Emily",
     role: "Social Media Influencer",
-    avatarSrc: "/assets/f38a6b693a901457.webp",
+    avatarSrc: "/assets/sections/client-feedback/avatar-woman.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -22,7 +22,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 1,
     name: "Zin Min Khant",
     role: "Business Owner",
-    avatarSrc: "/assets/f38a6b693a901457.webp",
+    avatarSrc: "/assets/sections/client-feedback/avatar-woman.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -30,7 +30,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 2,
     name: "Emily",
     role: "Social Media Influencer",
-    avatarSrc: "/assets/097afa946fc47d78.webp",
+    avatarSrc: "/assets/sections/client-feedback/avatar-man-glasses.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -38,7 +38,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 3,
     name: "Zin Min Khant",
     role: "Business Owner",
-    avatarSrc: "/assets/2f83d371921240fa.webp",
+    avatarSrc: "/assets/sections/client-feedback/avatar-man-smile.webp",
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -80,7 +80,7 @@ function TestimonialCard({
             />
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.webp"
+              src="/assets/shared/backgrounds/review-card-texture.webp"
               className="size-full rounded-[20px] object-cover opacity-20 mix-blend-overlay"
             />
           </div>
@@ -92,7 +92,7 @@ function TestimonialCard({
                 <div className="absolute inset-[7.75%_5.6%_7.6%_5.57%]">
                   <img
                     alt=""
-                    src="/assets/608f22cfb52c66cd.svg"
+                    src="/assets/sections/client-feedback/review-star.svg"
                     className="block size-full max-w-none"
                   />
                 </div>
@@ -110,7 +110,7 @@ function TestimonialCard({
         <div className="h-[23px] w-[78px] shrink-0">
           <img
             alt=""
-            src="/assets/dc0a14b18bb67427.svg"
+            src="/assets/sections/client-feedback/speech-bubble-pointer.svg"
             className="block size-full max-w-none"
           />
         </div>

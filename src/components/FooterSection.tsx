@@ -6,37 +6,37 @@ const SOCIAL_LINKS = [
   {
     name: 'Facebook',
     href: '#home',
-    src: '/assets/70e1affccbad5f8d.webp',
+    src: '/assets/shared/platforms/facebook.webp',
     imgClass: 'left-[-16.67%] top-[-16.67%] size-[133.33%]',
   },
   {
     name: 'Instagram',
     href: '#home',
-    src: '/assets/042e089baccdf80f.webp',
+    src: '/assets/shared/platforms/instagram.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'LinkedIn',
     href: '#home',
-    src: '/assets/192fa5f1f537afb4.webp',
+    src: '/assets/shared/platforms/linkedin.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'X (Twitter)',
     href: '#home',
-    src: '/assets/8b8f88f5314d778f.webp',
+    src: '/assets/shared/platforms/x.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'TikTok',
     href: '#home',
-    src: '/assets/51a334c0f3b69210.webp',
+    src: '/assets/shared/platforms/tiktok.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'Telegram',
     href: '#home',
-    src: '/assets/0c2cd74b700ce476.webp',
+    src: '/assets/shared/platforms/telegram.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
 ];
@@ -103,7 +103,7 @@ export function FooterSection({ onOpenSignUp }: FooterSectionProps) {
               <a href="#home" className="relative block h-[42px] w-[240px] sm:h-[48px] sm:w-[275.394px]">
                 <img
                   alt="Inforisen"
-                  src="/assets/082d7706a94bac24.svg"
+                  src="/assets/shared/brand/logo.svg"
                   className="block size-full max-w-none object-contain object-left"
                 />
               </a>
@@ -284,7 +284,7 @@ export function FooterSection({ onOpenSignUp }: FooterSectionProps) {
           <div className="relative mx-auto w-[92%] max-w-[1095px] aspect-[1094.92/190.84]">
             <img
               alt=""
-              src="/assets/af3dd1702ca5548e.svg"
+              src="/assets/shared/brand/wordmark-outline.svg"
               className="block size-full max-w-none"
             />
           </div>

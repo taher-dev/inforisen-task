@@ -8,32 +8,32 @@ interface HeroSectionProps {
 const HERO_SOCIAL_ICONS = [
   {
     name: 'Facebook',
-    src: '/assets/hero/facebook.webp',
+    src: '/assets/sections/hero/facebook.webp',
     posClass: 'left-[25.21%] right-[63.84%] aspect-[234/234]',
   },
   {
     name: 'Instagram',
-    src: '/assets/hero/instagram.webp',
+    src: '/assets/sections/hero/instagram.webp',
     posClass: 'left-[36.16%] right-[53.01%] aspect-[230/234]',
   },
   {
     name: 'LinkedIn',
-    src: '/assets/hero/linkedin.webp',
+    src: '/assets/sections/hero/linkedin.webp',
     posClass: 'left-[46.99%] right-[42.05%] aspect-[234/234]',
   },
   {
     name: 'Spotify',
-    src: '/assets/hero/spotify.webp',
+    src: '/assets/sections/hero/spotify.webp',
     posClass: 'left-[57.95%] right-[30.96%] aspect-[234/231]',
   },
   {
     name: 'Telegram',
-    src: '/assets/hero/telegram.webp',
+    src: '/assets/sections/hero/telegram.webp',
     posClass: 'left-[69.04%] right-[20.14%] aspect-[230/234]',
   },
   {
     name: 'TikTok',
-    src: '/assets/hero/tiktok.webp',
+    src: '/assets/sections/hero/tiktok.webp',
     posClass: 'left-[79.86%] right-[9.32%] aspect-[230/234]',
   },
 ];
@@ -56,7 +56,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
         >
           <img
             alt=""
-            src="/assets/e1aba7e0aa2feb8e.svg"
+            src="/assets/shared/backgrounds/world-map.svg"
             className="block size-full max-w-none"
           />
         </div>
@@ -103,7 +103,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
             data-node-id="1:9575"
           >
             <GlowButton
-              iconSrc="/assets/847c8ee5599b5e85.svg"
+              iconSrc="/assets/shared/icons/account-action.svg"
               onClick={onOpenSignIn}
               className="w-[206px]"
             >
@@ -136,7 +136,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                     <div className="absolute inset-[-15.46%]">
                       <img
                         alt=""
-                        src="/assets/hero/sphere-glow.svg"
+                        src="/assets/sections/hero/sphere-glow.svg"
                         className="block size-full max-w-none"
                       />
                     </div>
@@ -147,7 +147,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                   >
                     <img
                       alt=""
-                      src="/assets/hero/sphere-texture.webp"
+                      src="/assets/sections/hero/sphere-texture.webp"
                       className="pointer-events-none absolute inset-0 size-full max-w-none object-bottom"
                     />
                   </div>
@@ -156,12 +156,12 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                 {/* Masked lower character inside circle */}
                 <div
                   className="absolute left-[182px] top-0 h-[765px] w-[510px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-18px_197px] mask-size-[517px_517px]"
-                  style={{ maskImage: 'url("/assets/hero/specialist-mask.svg")' }}
+                  style={{ maskImage: 'url("/assets/sections/hero/specialist-mask.svg")' }}
                   data-node-id="1:12532"
                 >
                   <img
                     alt="Inforisen growth specialist"
-                    src="/assets/415d54b37e1afd42.webp"
+                    src="/assets/shared/illustrations/smm-specialist.webp"
                     className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                   />
                 </div>
@@ -176,7 +176,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                       <div className="pointer-events-none absolute inset-0 overflow-hidden">
                         <img
                           alt="Analytics dashboard card"
-                          src="/assets/hero/analytics-dashboard.webp"
+                          src="/assets/sections/hero/analytics-dashboard.webp"
                           className="absolute left-[-13.84%] top-[-13.91%] h-[123.65%] w-[133.93%] max-w-none"
                         />
                       </div>
@@ -189,7 +189,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                   <div className="pointer-events-none absolute inset-0 overflow-hidden">
                     <img
                       alt=""
-                      src="/assets/415d54b37e1afd42.webp"
+                      src="/assets/shared/illustrations/smm-specialist.webp"
                       className="absolute left-0 top-0 h-[127.29%] w-full max-w-none"
                     />
                   </div>
@@ -202,7 +202,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                 >
                   <img
                     alt="3D growth chart"
-                    src="/assets/hero/growth-chart.webp"
+                    src="/assets/sections/hero/growth-chart.webp"
                     className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                   />
                 </div>

@@ -20,7 +20,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
         <div className="absolute left-[calc(50%+56.86px)] top-[472.7px] h-[651.303px] w-[1285.723px] -translate-x-1/2">
           <img
             alt=""
-            src="/assets/f8c9a74208cb6271.svg"
+            src="/assets/sections/affiliate/light-beams.svg"
             className="block size-full max-w-none"
           />
         </div>
@@ -93,7 +93,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
           />
 
           <GlowButton
-            iconSrc="/assets/847c8ee5599b5e85.svg"
+            iconSrc="/assets/shared/icons/account-action.svg"
             onClick={onOpenSignUp}
             className="px-[28px]"
           >
@@ -115,18 +115,18 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
                   style={{
                     backgroundImage:
                       'linear-gradient(90deg, #d87f16 0%, #ff6b00 50.481%, #82330c 100%)',
-                    maskImage: 'url("/assets/3b010fb786fbf2d9.svg")',
+                    maskImage: 'url("/assets/sections/affiliate/character-mask.svg")',
                   }}
                   data-node-id="1:11255"
                 />
                 <div
                   className="absolute left-[43px] top-[-81px] h-[500px] w-[333px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-43px_81px] mask-size-[419px_419px]"
-                  style={{ maskImage: 'url("/assets/3b010fb786fbf2d9.svg")' }}
+                  style={{ maskImage: 'url("/assets/sections/affiliate/character-mask.svg")' }}
                   data-node-id="1:11256"
                 >
                   <img
                     alt=""
-                    src="/assets/415d54b37e1afd42.webp"
+                    src="/assets/shared/illustrations/smm-specialist.webp"
                     className="pointer-events-none absolute left-0 top-0 h-[100.05%] w-full max-w-none"
                   />
                 </div>
@@ -139,7 +139,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
               >
                 <img
                   alt="Affiliate partner"
-                  src="/assets/415d54b37e1afd42.webp"
+                  src="/assets/shared/illustrations/smm-specialist.webp"
                   className="absolute left-0 top-0 h-[100.05%] w-full max-w-none"
                 />
               </div>
@@ -151,7 +151,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
               >
                 <img
                   alt="Child panel interface"
-                  src="/assets/0a2e4ee3fcef82a6.webp"
+                  src="/assets/sections/affiliate/control-device.webp"
                   className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                 />
               </div>
@@ -165,7 +165,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
                   <div className="relative size-[223px]">
                     <img
                       alt="Affiliate network"
-                      src="/assets/7f04cdfc0cea15e5.webp"
+                      src="/assets/sections/affiliate/network-connection.webp"
                       className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                     />
                   </div>

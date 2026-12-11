@@ -6,26 +6,26 @@ interface AdvantagesSectionProps {
 }
 
 const ROCKET_ICON_LAYERS = [
-  { src: '/assets/3db79c76172db221.svg', pos: 'inset-[65.54%_65.54%_0.02%_0]' },
-  { src: '/assets/6f19b72eb3d8e1ac.svg', pos: 'inset-[30.66%_30.66%_3.85%_3.83%]' },
-  { src: '/assets/b96477fe96b1306e.svg', pos: 'inset-[63.71%_63.69%_9.57%_9.57%]' },
-  { src: '/assets/70f1a8709ecca016.svg', pos: 'inset-[56.25%_56.25%_16.58%_16.6%]' },
-  { src: '/assets/0bcacfe20d7444ca.svg', pos: 'inset-[56.25%_56.25%_16.58%_16.6%]' },
-  { src: '/assets/192e44db4f9efa7f.svg', pos: 'inset-[56.25%_56.25%_16.58%_16.6%]' },
-  { src: '/assets/0652f56b26f7ff20.svg', pos: 'inset-[65.55%_56.34%_16.67%_26.68%]' },
-  { src: '/assets/9e60279526543a8d.svg', pos: 'inset-[67.07%_56.33%_16.67%_27.4%]' },
-  { src: '/assets/1e3cd6284197e994.svg', pos: 'inset-[5.18%_5.18%_20.04%_20.03%]' },
-  { src: '/assets/e36bf857e401b435.svg', pos: 'inset-[7.89%_5.18%_20.05%_25.92%]' },
-  { src: '/assets/e5c22b678d0e3a6e.svg', pos: 'inset-[7.89%_5.18%_20.05%_25.92%]' },
-  { src: '/assets/d516ce565afd3d95.svg', pos: 'inset-[33.5%_18.59%_25.43%_51.87%]' },
-  { src: '/assets/36f51149ae21c1c2.svg', pos: 'inset-[0.01%_0.01%_72.17%_72.17%]' },
-  { src: '/assets/4d96913c44f733ec.svg', pos: 'inset-[0.01%_0.01%_72.17%_78.18%]' },
-  { src: '/assets/df1d9576085896f3.svg', pos: 'inset-[40.18%_40.16%_20.03%_20.04%]' },
-  { src: '/assets/c9c7a15506bb7de4.svg', pos: 'inset-[18.59%_18.57%_51.86%_51.87%]' },
-  { src: '/assets/bf289ef7d77e14d5.svg', pos: 'inset-[22.21%_22.21%_55.49%_55.49%]' },
-  { src: '/assets/d3148b4899c53499.svg', pos: 'inset-[43.73%_43.74%_33.58%_33.58%]' },
-  { src: '/assets/48a7ef52383d5344.svg', pos: 'inset-[50.25%_49.69%_20.05%_30.51%]' },
-  { src: '/assets/7146013bcd847c28.svg', pos: 'inset-[49.67%_49.68%_26.66%_26.66%]' },
+  { src: '/assets/sections/advantages/rocket-layer-01.svg', pos: 'inset-[65.54%_65.54%_0.02%_0]' },
+  { src: '/assets/sections/advantages/rocket-layer-02.svg', pos: 'inset-[30.66%_30.66%_3.85%_3.83%]' },
+  { src: '/assets/sections/advantages/rocket-layer-03.svg', pos: 'inset-[63.71%_63.69%_9.57%_9.57%]' },
+  { src: '/assets/sections/advantages/rocket-layer-04.svg', pos: 'inset-[56.25%_56.25%_16.58%_16.6%]' },
+  { src: '/assets/sections/advantages/rocket-layer-05.svg', pos: 'inset-[56.25%_56.25%_16.58%_16.6%]' },
+  { src: '/assets/sections/advantages/rocket-layer-06.svg', pos: 'inset-[56.25%_56.25%_16.58%_16.6%]' },
+  { src: '/assets/sections/advantages/rocket-layer-07.svg', pos: 'inset-[65.55%_56.34%_16.67%_26.68%]' },
+  { src: '/assets/sections/advantages/rocket-layer-08.svg', pos: 'inset-[67.07%_56.33%_16.67%_27.4%]' },
+  { src: '/assets/sections/advantages/rocket-layer-09.svg', pos: 'inset-[5.18%_5.18%_20.04%_20.03%]' },
+  { src: '/assets/sections/advantages/rocket-layer-10.svg', pos: 'inset-[7.89%_5.18%_20.05%_25.92%]' },
+  { src: '/assets/sections/advantages/rocket-layer-11.svg', pos: 'inset-[7.89%_5.18%_20.05%_25.92%]' },
+  { src: '/assets/sections/advantages/rocket-layer-12.svg', pos: 'inset-[33.5%_18.59%_25.43%_51.87%]' },
+  { src: '/assets/sections/advantages/rocket-layer-13.svg', pos: 'inset-[0.01%_0.01%_72.17%_72.17%]' },
+  { src: '/assets/sections/advantages/rocket-layer-14.svg', pos: 'inset-[0.01%_0.01%_72.17%_78.18%]' },
+  { src: '/assets/sections/advantages/rocket-layer-15.svg', pos: 'inset-[40.18%_40.16%_20.03%_20.04%]' },
+  { src: '/assets/sections/advantages/rocket-layer-16.svg', pos: 'inset-[18.59%_18.57%_51.86%_51.87%]' },
+  { src: '/assets/sections/advantages/rocket-layer-17.svg', pos: 'inset-[22.21%_22.21%_55.49%_55.49%]' },
+  { src: '/assets/sections/advantages/rocket-layer-18.svg', pos: 'inset-[43.73%_43.74%_33.58%_33.58%]' },
+  { src: '/assets/sections/advantages/rocket-layer-19.svg', pos: 'inset-[50.25%_49.69%_20.05%_30.51%]' },
+  { src: '/assets/sections/advantages/rocket-layer-20.svg', pos: 'inset-[49.67%_49.68%_26.66%_26.66%]' },
 ];
 
 interface AdvantageItem {
@@ -48,7 +48,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
         <div className="absolute inset-[2.13%_-0.01%_2.13%_0.01%]">
           <img
             alt=""
-            src="/assets/a23d07dbe2ec3f75.svg"
+            src="/assets/sections/advantages/high-quality-engagement.svg"
             className="block size-full max-w-none"
           />
         </div>
@@ -65,7 +65,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[36px]">
         <img
           alt=""
-          src="/assets/108dd416e0df70e4.svg"
+          src="/assets/sections/advantages/platform-range.svg"
           className="block size-full max-w-none"
         />
       </div>
@@ -97,7 +97,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[60px]">
         <img
           alt=""
-          src="/assets/c3dbc2f04f288672.webp"
+          src="/assets/sections/advantages/cost-effective.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -113,7 +113,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative h-[80px] w-[73px]">
         <img
           alt=""
-          src="/assets/da66c878aadb40b8.webp"
+          src="/assets/sections/advantages/payment-systems.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -129,7 +129,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[60px]">
         <img
           alt=""
-          src="/assets/27c18f26feac16ac.webp"
+          src="/assets/sections/advantages/fast-orders.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -145,7 +145,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[50px]">
         <img
           alt=""
-          src="/assets/4e5ee1cc3746e51e.webp"
+          src="/assets/sections/advantages/24-7-support.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -161,7 +161,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[70px]">
         <img
           alt=""
-          src="/assets/eca4a6a7ddcd8aef.webp"
+          src="/assets/sections/advantages/refunds.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -177,7 +177,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative h-[90px] w-[80px]">
         <img
           alt=""
-          src="/assets/b3fec6f90ec5340a.webp"
+          src="/assets/sections/advantages/country-specific-services.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -202,7 +202,7 @@ export function AdvantagesSection({ onBuyNow }: AdvantagesSectionProps) {
           <div className="absolute inset-[-13.61%_-10.42%]">
             <img
               alt=""
-              src="/assets/c686cbc5eff76318.svg"
+              src="/assets/sections/advantages/ambient-glow.svg"
               className="block size-full max-w-none"
             />
           </div>
@@ -211,7 +211,7 @@ export function AdvantagesSection({ onBuyNow }: AdvantagesSectionProps) {
           <div className="absolute inset-[-39.14%_-11.26%]">
             <img
               alt=""
-              src="/assets/307fd6b02aae1834.svg"
+              src="/assets/sections/advantages/ambient-glow-wide.svg"
               className="block size-full max-w-none"
             />
           </div>
@@ -220,7 +220,7 @@ export function AdvantagesSection({ onBuyNow }: AdvantagesSectionProps) {
           <div className="absolute inset-[-79.58%_-15.3%]">
             <img
               alt=""
-              src="/assets/c81a25ef9eacc05a.svg"
+              src="/assets/sections/advantages/ambient-glow-highlight.svg"
               className="block size-full max-w-none"
             />
           </div>
