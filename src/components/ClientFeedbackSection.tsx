@@ -1,0 +1,346 @@
+import { useEffect, useRef, useState } from 'react';
+import { SectionHeading } from './ui/Shared';
+
+interface Testimonial {
+  id: number;
+  name: string;
+  role: string;
+  avatarSrc: string;
+  quote: string;
+}
+
+const TESTIMONIALS: Testimonial[] = [
+  {
+    id: 0,
+    name: 'Emily',
+    role: 'Social Media Influencer',
+    avatarSrc: '/assets/f38a6b693a901457.png',
+    quote:
+      "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
+  },
+  {
+    id: 1,
+    name: 'Zin Min Khant',
+    role: 'Business Owner',
+    avatarSrc: '/assets/f38a6b693a901457.png',
+    quote:
+      "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
+  },
+  {
+    id: 2,
+    name: 'Emily',
+    role: 'Social Media Influencer',
+    avatarSrc: '/assets/097afa946fc47d78.png',
+    quote:
+      "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
+  },
+  {
+    id: 3,
+    name: 'Zin Min Khant',
+    role: 'Business Owner',
+    avatarSrc: '/assets/2f83d371921240fa.png',
+    quote:
+      "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
+  },
+];
+
+// Repeated 3x for seamless infinite desktop carousel sliding
+const DESKTOP_TRACK = [...TESTIMONIALS, ...TESTIMONIALS, ...TESTIMONIALS];
+const TICK_POSITIONS = [17.1, 34.3, 51.5, 68.6, 85.7];
+
+function TestimonialCard({
+  item,
+  dimmed = false,
+  onClick,
+}: {
+  item: Testimonial;
+  dimmed?: boolean;
+  onClick?: () => void;
+}) {
+  return (
+    <div
+      onClick={onClick}
+      className={`flex w-full shrink-0 cursor-pointer flex-col gap-[12px] transition-opacity duration-500 lg:w-[510px] ${
+        dimmed ? 'opacity-30 hover:opacity-60' : 'opacity-100'
+      }`}
+    >
+      {/* Speech Bubble */}
+      <div className="flex flex-col items-start">
+        <div className="warm-gradient-border relative flex min-h-[257px] w-full flex-col items-start gap-[24px] overflow-hidden rounded-[20px] px-[28px] py-[36px] sm:px-[40px] sm:py-[48px]">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 rounded-[20px]"
+          >
+            <div
+              className="absolute inset-0 rounded-[20px]"
+              style={{
+                backgroundImage:
+                  'linear-gradient(180deg, #1a1a1a 29.71%, rgba(26, 26, 26, 0) 75.895%)',
+              }}
+            />
+            <img
+              alt=""
+              src="/assets/eb2e2ee95c17474f.png"
+              className="size-full rounded-[20px] object-cover opacity-20 mix-blend-overlay"
+            />
+          </div>
+
+          {/* 5 White Stars Pill */}
+          <div className="relative z-10 flex items-center gap-[4px] rounded-[8px] bg-[#1a1a1a] px-[10px] py-[8px]">
+            {Array.from({ length: 5 }).map((_, i) => (
+              <div key={i} className="relative size-[16px] overflow-hidden">
+                <div className="absolute inset-[7.75%_5.6%_7.6%_5.57%]">
+                  <img
+                    alt=""
+                    src="/assets/608f22cfb52c66cd.svg"
+                    className="block size-full max-w-none"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Quote */}
+          <p className="relative z-10 font-geist text-[14px] font-normal leading-[1.5] text-[#d2d2d2]">
+            {item.quote}
+          </p>
+        </div>
+
+        {/* Speech Bubble Pointer Tip */}
+        <div className="h-[23px] w-[78px] shrink-0">
+          <img
+            alt=""
+            src="/assets/dc0a14b18bb67427.svg"
+            className="block size-full max-w-none"
+          />
+        </div>
+      </div>
+
+      {/* Author */}
+      <div className="flex items-center gap-[14px] pl-[8px]">
+        <div className="relative size-[70px] shrink-0 overflow-hidden rounded-full border-2 border-[#ff8a3d]">
+          <img
+            alt={item.name}
+            src={item.avatarSrc}
+            className="size-full object-cover"
+          />
+        </div>
+        <div className="flex flex-col gap-[4px]">
+          <p className="font-geist text-[16px] font-semibold leading-[1.5] text-[#ff8a3d]">
+            {item.name}
+          </p>
+          <p className="font-geist text-[14px] font-normal leading-[1.5] text-[#d2d2d2]">
+            {item.role}
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export function ClientFeedbackSection() {
+  const count = TESTIMONIALS.length;
+  // Track index inside DESKTOP_TRACK (starts at middle copy index 5 => testimonial 1)
+  const [trackIndex, setTrackIndex] = useState(count + 1);
+  const [animateTrack, setAnimateTrack] = useState(true);
+  const [isPaused, setIsPaused] = useState(false);
+  const touchStartX = useRef<number | null>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+
+  const activeIndex = ((trackIndex % count) + count) % count;
+  const progressPercent = TICK_POSITIONS[activeIndex] ?? 34.3;
+
+  // Auto-advance through all feedbacks continuously (pauses on hover/touch)
+  useEffect(() => {
+    if (isPaused) return;
+    const timer = window.setInterval(() => {
+      setAnimateTrack(true);
+      setTrackIndex((prev) => prev + 1);
+    }, 3500);
+    return () => window.clearInterval(timer);
+  }, [isPaused]);
+
+  // Silently re-center trackIndex into the middle copy [count .. 2*count - 1] after transition
+  const handleTransitionEnd = () => {
+    if (trackIndex >= count * 2 || trackIndex < count) {
+      setAnimateTrack(false);
+      setTrackIndex(count + activeIndex);
+    }
+  };
+
+  useEffect(() => {
+    if (!animateTrack) {
+      const id = window.requestAnimationFrame(() => {
+        setAnimateTrack(true);
+      });
+      return () => window.cancelAnimationFrame(id);
+    }
+  }, [animateTrack]);
+
+  const goToLogicalIndex = (idx: number) => {
+    setAnimateTrack(true);
+    setTrackIndex(count + idx);
+  };
+
+  const handleBarClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = barRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const ratio = (e.clientX - rect.left) / rect.width;
+    const clamped = Math.max(0, Math.min(count - 1, Math.floor(ratio * count)));
+    goToLogicalIndex(clamped);
+  };
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    setIsPaused(true);
+    touchStartX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current !== null) {
+      const delta = e.changedTouches[0].clientX - touchStartX.current;
+      touchStartX.current = null;
+      if (Math.abs(delta) >= 40) {
+        setAnimateTrack(true);
+        setTrackIndex((prev) => (delta < 0 ? prev + 1 : prev - 1));
+      }
+    }
+    setIsPaused(false);
+  };
+
+  return (
+    <section
+      id="testimonials"
+      className="relative w-full overflow-hidden py-[64px] lg:py-[72px]"
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      data-node-id="1:11445"
+    >
+      <div className="flex flex-col items-center gap-[48px] lg:gap-[60px]">
+        <div className="section-container flex flex-col items-center">
+          <SectionHeading
+            tag="Testimonial"
+            className="max-w-[885px]"
+            title={
+              <>
+                Client feedback on our{' '}
+                <span className="block text-[#ff8a3d]">Cheap SMM Panel Services</span>
+              </>
+            }
+            description={
+              <p className="max-w-[660px]">
+                Nothing speaks louder than the voices of satisfied customers. At inforisen, we pride
+                ourselves on the positive impacts we&apos;ve made on our clients.
+              </p>
+            }
+          />
+        </div>
+
+        {/* Desktop Continuous Sliding 4-Card Showcase */}
+        <div
+          className="relative hidden h-[366px] w-full overflow-hidden lg:block"
+          data-node-id="1:11464"
+        >
+          <div
+            onTransitionEnd={handleTransitionEnd}
+            className={`absolute left-1/2 top-0 flex gap-[30px] ${
+              animateTrack ? 'transition-transform duration-500 ease-out' : ''
+            }`}
+            style={{
+              transform: `translateX(${-525 - trackIndex * 540}px)`,
+            }}
+          >
+            {DESKTOP_TRACK.map((item, slotIdx) => {
+              const isCenterPair = slotIdx === trackIndex || slotIdx === trackIndex + 1;
+              return (
+                <TestimonialCard
+                  key={`${item.id}-${slotIdx}`}
+                  item={item}
+                  dimmed={!isCenterPair}
+                  onClick={() => {
+                    setAnimateTrack(true);
+                    setTrackIndex(slotIdx);
+                  }}
+                />
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Mobile / Tablet Sliding Carousel */}
+        <div
+          className="section-container lg:hidden"
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+        >
+          <div className="mx-auto w-full max-w-[510px] overflow-hidden">
+            <div
+              className="flex transition-transform duration-500 ease-out"
+              style={{ transform: `translateX(-${activeIndex * 100}%)` }}
+            >
+              {TESTIMONIALS.map((item) => (
+                <div key={item.id} className="w-full shrink-0 px-0.5">
+                  <TestimonialCard item={item} />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Interactive Progress Bar */}
+        <div className="section-container">
+          <div
+            ref={barRef}
+            onClick={handleBarClick}
+            role="slider"
+            aria-label="Testimonial carousel progress"
+            aria-valuemin={1}
+            aria-valuemax={count}
+            aria-valuenow={activeIndex + 1}
+            tabIndex={0}
+            className="relative flex h-[24px] w-full cursor-pointer items-center select-none"
+            data-node-id="1:11573"
+          >
+            {/* Track */}
+            <div className="relative h-[10px] w-full overflow-hidden rounded-[5px] bg-[#8c8c8c]/25">
+              {/* Gradient Progress Fill */}
+              <div
+                className="h-full rounded-[4px] transition-all duration-500 ease-out"
+                style={{
+                  width: `${progressPercent}%`,
+                  backgroundImage:
+                    'linear-gradient(90deg, #4BF2B7 0%, #FF8A3D 42%, #FDF5A6 96%)',
+                }}
+              />
+            </div>
+
+            {/* Vertical Tick Markers */}
+            {TICK_POSITIONS.map((pos, i) => (
+              <button
+                key={pos}
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  goToLogicalIndex(Math.min(count - 1, i));
+                }}
+                aria-label={`View testimonial ${Math.min(count, i + 1)}`}
+                style={{ left: `${pos}%` }}
+                className="absolute top-[3px] h-[18px] w-px -translate-x-1/2 cursor-pointer bg-[#f1f1f1]/85"
+              />
+            ))}
+
+            {/* Glowing Gradient Ring Thumb */}
+            <div
+              className="pointer-events-none absolute top-1/2 size-[20px] -translate-x-1/2 -translate-y-1/2 rounded-full p-[4px] transition-all duration-500 ease-out"
+              style={{
+                left: `${progressPercent}%`,
+                backgroundImage: 'linear-gradient(110deg, #FF7700 0%, #7F60F9 100%)',
+              }}
+            >
+              <div className="size-full rounded-full bg-black" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

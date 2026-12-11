@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Poetsen One", "Geist", cursive, sans-serif;
+  --font-inter: "Inter", system-ui, sans-serif;
+
+  --color-brand-orange: #ff8a3d;
+  --color-brand-orange-deep: #fe6511;
+  --color-surface-card: #231f20;
+  --color-border-warm: #8f542e;
+  --color-ink-light: #f7f2f2;
+  --color-ink-muted: #d2d2d2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #000000;
+    color: #f7f2f2;
+  }
+
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    html {
+      zoom: 0.68;
+    }
+  }
+
+  @media (min-width: 1280px) and (max-width: 1439px) {
+    html {
+      zoom: 0.7;
+    }
+  }
+
+  @media (min-width: 1440px) and (max-width: 1599px) {
+    html {
+      zoom: 0.75;
+    }
+  }
+
+  @media (min-width: 1600px) and (max-width: 1799px) {
+    html {
+      zoom: 0.83;
+    }
+  }
+
+  @media (min-width: 1800px) and (max-width: 1919px) {
+    html {
+      zoom: 0.92;
+    }
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #000000;
+    color: #f7f2f2;
+  }
+}
+
+@layer components {
+  .font-poetsen {
+    font-family: var(--font-display);
+  }
+
+  .font-geist {
+    font-family: var(--font-sans);
+  }
+
+  .font-geist-mono {
+    font-family: var(--font-mono);
+  }
+
+  .font-inter {
+    font-family: var(--font-inter);
+  }
+
+  /* Reusable orange glow CTA button surface */
+  .btn-primary-glow {
+    position: relative;
+    border: 1px solid #ffffff;
+    border-radius: 12px;
+    background: linear-gradient(to bottom, #ff8a3d, #fe6511);
+    box-shadow:
+      inset 0px 1px 16px 0px #ffeddb,
+      inset 0px 1px 4px 0px #ffeddb,
+      0px 24.721px 16.129px rgba(255, 138, 61, 0.2),
+      0px 4px 2px rgba(255, 138, 61, 0.16);
+    transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .btn-primary-glow:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0px 1px 16px 0px #ffeddb,
+      inset 0px 1px 4px 0px #ffeddb,
+      0px 26px 24px rgba(255, 138, 61, 0.28),
+      0px 6px 6px rgba(255, 138, 61, 0.2);
+  }
+
+  .btn-primary-glow:active {
+    transform: translateY(0px);
+  }
+
+  .btn-outline-warm {
+    position: relative;
+    border-radius: 12px;
+    transition: background-color 0.18s ease, transform 0.18s ease;
+  }
+
+  .btn-outline-warm::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(180deg, rgba(253, 245, 166, 0.42) 0%, rgba(255, 138, 61, 0.38) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    transition: opacity 0.18s ease;
+  }
+
+  .btn-outline-warm:hover {
+    background-color: rgba(255, 138, 61, 0.08);
+  }
+
+  /* Warm gradient border helper matching Figma Dark-Border-Gradient */
+  .warm-gradient-border {
+    position: relative;
+  }
+
+  .warm-gradient-border::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(180deg, rgba(253, 245, 166, 0.42) 0%, rgba(255, 138, 61, 0.38) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  /* Advantages 80x80 icon box border gradient matching Figma */
+  .advantage-icon-box {
+    position: relative;
+    background-color: rgba(255, 255, 255, 0.04);
+  }
+
+  .advantage-icon-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 138, 61, 0.34) 0%,
+      rgba(255, 138, 61, 0.12) 50%,
+      rgba(255, 138, 61, 0.36) 100%
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .section-container {
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .section-container {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .section-container {
+      padding-left: 0;
+      padding-right: 0;
+    }
+  }
+
+  .glow-divider {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #ff7700 50%, rgba(0, 0, 0, 0) 100%);
+    box-shadow: 0px 4px 16px 0px #c8a15d;
+  }
+}
