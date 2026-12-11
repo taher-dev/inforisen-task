@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 interface HeaderProps {
   isLightMode: boolean;
@@ -17,11 +17,47 @@ const NAV_LINKS = [
 
 export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileHeaderHidden, setMobileHeaderHidden] = useState(false);
+
+  useEffect(() => {
+    let previousScrollY = window.scrollY;
+    const mobileViewport = window.matchMedia('(max-width: 1023px)');
+
+    const handleScroll = () => {
+      const currentScrollY = window.scrollY;
+
+      if (!mobileViewport.matches || mobileMenuOpen || currentScrollY <= 88) {
+        setMobileHeaderHidden(false);
+      } else if (currentScrollY > previousScrollY + 4) {
+        setMobileHeaderHidden(true);
+      } else if (currentScrollY < previousScrollY - 4) {
+        setMobileHeaderHidden(false);
+      }
+
+      previousScrollY = currentScrollY;
+    };
+
+    const handleResize = () => {
+      if (!mobileViewport.matches) {
+        setMobileHeaderHidden(false);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleResize);
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleResize);
+    };
+  }, [mobileMenuOpen]);
 
   return (
     <>
       <header
-        className="fixed inset-x-0 top-0 z-40 border-b border-white/[0.04] bg-[#ffffff0a] backdrop-blur-md"
+        className={`fixed inset-x-0 top-0 z-40 border-b border-white/[0.04] bg-[#ffffff0a] backdrop-blur-md transition-transform duration-300 ${
+          mobileHeaderHidden ? '-translate-y-full lg:translate-y-0' : ''
+        }`}
         data-node-id="1:12089"
       >
         <div className="section-container flex h-[88px] items-center justify-between">
