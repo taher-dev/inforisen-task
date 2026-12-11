@@ -19,11 +19,12 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header
-      className="fixed inset-x-0 top-0 z-40 border-b border-white/[0.04] bg-[#ffffff0a] backdrop-blur-md"
-      data-node-id="1:12089"
-    >
-      <div className="section-container flex h-[88px] items-center justify-between">
+    <>
+      <header
+        className="fixed inset-x-0 top-0 z-40 border-b border-white/[0.04] bg-[#ffffff0a] backdrop-blur-md"
+        data-node-id="1:12089"
+      >
+        <div className="section-container flex h-[88px] items-center justify-between">
         {/* Brand Logo */}
         <a
           href="#home"
@@ -107,32 +108,58 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-label="Toggle navigation menu"
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-navigation"
             className="flex h-9 w-9 cursor-pointer flex-col items-center justify-center gap-1.5 rounded-lg border border-white/15 text-white lg:hidden"
           >
-            <span className="h-0.5 w-4 bg-current" />
-            <span className="h-0.5 w-4 bg-current" />
-            <span className="h-0.5 w-4 bg-current" />
+            <span
+              className={`h-0.5 w-4 bg-current transition-transform duration-200 ${
+                mobileMenuOpen ? 'translate-y-2 rotate-45' : ''
+              }`}
+            />
+            <span
+              className={`h-0.5 w-4 bg-current transition-opacity duration-200 ${
+                mobileMenuOpen ? 'opacity-0' : ''
+              }`}
+            />
+            <span
+              className={`h-0.5 w-4 bg-current transition-transform duration-200 ${
+                mobileMenuOpen ? '-translate-y-2 -rotate-45' : ''
+              }`}
+            />
           </button>
         </div>
-      </div>
-
-      {/* Mobile Dropdown */}
-      {mobileMenuOpen && (
-        <div className="border-t border-white/10 bg-black/95 px-6 py-4 lg:hidden">
-          <nav className="flex flex-col gap-3 font-geist text-[14px] text-[#f7f2f2]">
-            {NAV_LINKS.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                onClick={() => setMobileMenuOpen(false)}
-                className="py-1 transition-colors hover:text-[#ff8a3d]"
-              >
-                {item.label}
-              </a>
-            ))}
-          </nav>
         </div>
+
+        {/* Mobile Dropdown */}
+        {mobileMenuOpen && (
+          <div
+            id="mobile-navigation"
+            className="border-t border-white/10 bg-black/70 px-6 py-4 shadow-xl shadow-black/30 backdrop-blur-xl lg:hidden"
+          >
+            <nav className="flex flex-col gap-3 font-geist text-[14px] text-[#f7f2f2]">
+              {NAV_LINKS.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="py-1 transition-colors hover:text-[#ff8a3d]"
+                >
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+          </div>
+        )}
+      </header>
+      {mobileMenuOpen && (
+        <button
+          type="button"
+          aria-label="Close navigation menu"
+          onClick={() => setMobileMenuOpen(false)}
+          className="fixed inset-0 z-30 cursor-default bg-black/55 backdrop-blur-sm lg:hidden"
+        />
       )}
-    </header>
+    </>
   );
 }
