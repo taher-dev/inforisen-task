@@ -70,7 +70,6 @@ npm run lint
 ```text
 public/
   assets/       Image and icon assets
-  favicon.svg   Legacy favicon asset
   inforisen-logo.webp
 src/
   components/   Page sections and reusable UI components
