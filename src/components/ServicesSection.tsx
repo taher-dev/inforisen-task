@@ -20,7 +20,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     row: 1,
     iconType: 'facebook',
     iconSrc: '/assets/70e1affccbad5f8d.webp',
-    badgeSrc: '/assets/86e360c16935946d.webp',
+    badgeSrc: '/assets/services/facebook-badge.webp',
     title: 'Best SMM Panel for Facebook',
     description:
       "Use our Facebook SMM panel customized advertising and engagement methods to extend your reach and drive meaningful conversations on Facebook. It's essential to choose a reputable and trustworthy provider that prioritizes security and adheres to best practices to ensure the safety of your accounts.",
@@ -42,7 +42,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'YouTube',
     row: 1,
     iconType: 'standard',
-    iconSrc: '/assets/165b928e3542164e.webp',
+    iconSrc: '/assets/services/youtube.webp',
     title: 'Best SMM Panel for YouTube',
     description:
       'Boost your YouTube channel visibility with high-retention video views, watch hours, subscribers, and engagement signals. Scale new uploads faster with gradual drip-feed delivery that supports organic discovery.',
@@ -97,7 +97,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'Spotify',
     row: 2,
     iconType: 'standard',
-    iconSrc: '/assets/30ad3ec023327a93.webp',
+    iconSrc: '/assets/services/spotify.webp',
     title: 'Best SMM Panel for Spotify',
     description:
       'Promote tracks, albums, and podcasts with geo-targeted Spotify streams, monthly listeners, and playlist followers designed to give independent artists stronger momentum.',
@@ -108,7 +108,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'Sound Cloud',
     row: 2,
     iconType: 'standard',
-    iconSrc: '/assets/7de1ec907a62c028.webp',
+    iconSrc: '/assets/services/soundcloud.webp',
     title: 'Best SMM Panel for Sound Cloud',
     description:
       'Increase SoundCloud plays, reposts, likes, and followers smoothly across releases. Transparent speed estimates and wholesale pricing help labels and artists maximize every drop.',
@@ -119,7 +119,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'Threads',
     row: 2,
     iconType: 'standard',
-    iconSrc: '/assets/0b71269dc809bb80.webp',
+    iconSrc: '/assets/services/threads.webp',
     title: 'Best SMM Panel for Threads',
     description:
       'Build early authority on Threads with consistent followers, likes, and reposts that keep your brand active in trending conversations alongside your Instagram presence.',
@@ -130,7 +130,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'Discord',
     row: 2,
     iconType: 'standard',
-    iconSrc: '/assets/08a96624a75e0a3b.webp',
+    iconSrc: '/assets/services/discord.webp',
     title: 'Best SMM Panel for Discord',
     description:
       'Grow your Discord server effortlessly with online and offline community members, server boosts, and invite campaigns tailored for gaming, SaaS, and creator hubs.',
@@ -141,7 +141,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'Traffic',
     row: 2,
     iconType: 'traffic',
-    iconSrc: '/assets/3d4c5414a28653b8.webp',
+    iconSrc: '/assets/services/website-traffic.webp',
     title: 'Best SMM Panel for Website Traffic',
     description:
       'Drive targeted global and country-specific visitor traffic to landing pages, blogs, and e-commerce stores with customizable sources and natural session pacing.',
@@ -152,7 +152,7 @@ const PLATFORM_SERVICES: PlatformService[] = [
     name: 'Shopee',
     row: 2,
     iconType: 'shopee',
-    iconSrc: '/assets/90facc0e67ef309b.webp',
+    iconSrc: '/assets/services/shopee.webp',
     title: 'Best SMM Panel for Shopee',
     description:
       'Boost store credibility on Shopee with shop followers, product likes, and engagement services that help your listings stand out in competitive marketplace searches.',
@@ -175,7 +175,7 @@ function PlatformIcon({ service }: { service: PlatformService }) {
         <div className="pointer-events-none absolute left-[6px] top-[6px] size-[12px] overflow-hidden">
           <img
             alt=""
-            src="/assets/ae3086786557e0c5.webp"
+            src="/assets/services/traffic-marker.webp"
             className="absolute left-[-32.62%] top-[-15.94%] h-[125%] w-[165.34%] max-w-none"
           />
         </div>
@@ -196,7 +196,7 @@ function PlatformIcon({ service }: { service: PlatformService }) {
         <div className="pointer-events-none absolute left-[7px] top-[8px] size-[10px] overflow-hidden">
           <img
             alt=""
-            src="/assets/a7028bc45541dba8.webp"
+            src="/assets/services/shopee-bag.webp"
             className="absolute left-[-21.53%] top-[-22.36%] size-[147.19%] max-w-none"
           />
         </div>
@@ -274,12 +274,12 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
       >
         <div
           className="absolute left-1/2 top-0 h-[3252px] w-[4875.474px] -translate-x-1/2 opacity-20 mix-blend-luminosity mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[1477.737px_0px] mask-size-[1920px_1263px]"
-          style={{ maskImage: 'url("/assets/9923f8138d7a9cc6.svg")' }}
+          style={{ maskImage: 'url("/assets/services/background-mask.svg")' }}
           data-node-id="1:9699"
         >
           <img
             alt=""
-            src="/assets/fa6be3eb45f0f33b.webp"
+            src="/assets/services/background-texture.webp"
             width={4875.474}
             height={3252}
             className="block size-full max-w-none"
@@ -349,7 +349,7 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                     >
                       <img
                         alt=""
-                        src="/assets/36166341f76bff35.svg"
+                        src="/assets/services/orange-backdrop.svg"
                         className="block size-full max-w-none"
                       />
                     </div>
@@ -365,11 +365,11 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                         <div className="-scale-y-100 rotate-180">
                           <div
                             className="relative h-[488px] w-[325px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-24px_161px] mask-size-[440px_306px]"
-                            style={{ maskImage: 'url("/assets/4bdd0b2c8e20748b.svg")' }}
+                            style={{ maskImage: 'url("/assets/services/artwork-mask.svg")' }}
                           >
                             <img
                               alt=""
-                              src="/assets/33cb78e8ebca0d66.webp"
+                              src="/assets/services/service-specialist.webp"
                               className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                             />
                           </div>
@@ -379,11 +379,11 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                         <div className="rotate-[1.06deg]">
                           <div
                             className="relative size-[200px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-318px_-124px] mask-size-[440px_306px]"
-                            style={{ maskImage: 'url("/assets/4bdd0b2c8e20748b.svg")' }}
+                            style={{ maskImage: 'url("/assets/services/artwork-mask.svg")' }}
                           >
                             <img
                               alt=""
-                              src="/assets/56a7a5a7a4a8f08c.webp"
+                              src="/assets/services/rocket.webp"
                               className="absolute left-[-4.86%] top-[-4.11%] size-[109.59%] max-w-none"
                             />
                           </div>
@@ -400,7 +400,7 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                         <div className="relative size-[181px]">
                           <img
                             alt=""
-                            src="/assets/b318a97c5063b7e8.webp"
+                            src="/assets/services/social-heart.webp"
                             className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                           />
                         </div>
@@ -416,7 +416,7 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                         <div className="relative size-[297px]">
                           <img
                             alt=""
-                            src="/assets/c679e10d4f12385f.webp"
+                            src="/assets/services/target-arrow.webp"
                             className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                           />
                         </div>
@@ -455,7 +455,7 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                           <div className="pointer-events-none absolute inset-0 overflow-hidden">
                             <img
                               alt="SMM panel service specialist"
-                              src="/assets/33cb78e8ebca0d66.webp"
+                              src="/assets/services/service-specialist.webp"
                               className="absolute left-[-0.05%] top-0 h-[104.5%] w-[100.1%] max-w-none"
                             />
                           </div>
@@ -472,7 +472,7 @@ export function ServicesSection({ onSelectAction }: ServicesSectionProps) {
                         <div className="relative size-[200px]">
                           <img
                             alt=""
-                            src="/assets/56a7a5a7a4a8f08c.webp"
+                            src="/assets/services/rocket.webp"
                             className="absolute left-[-4.86%] top-[-4.11%] size-[109.59%] max-w-none"
                           />
                         </div>
