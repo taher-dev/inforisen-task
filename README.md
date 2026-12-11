@@ -1,32 +1,102 @@
-# React + TypeScript + Vite
+# Inforisen Frontend Task
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive recreation of the Inforisen frontend design, built as part of the Frontend Developer Intern selection task.
 
-Currently, two official plugins are available:
+**Repository:** https://github.com/taher-dev/inforisen-task
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+This project implements the supplied Figma design for Inforisen, with a focus on visual accuracy, responsive layouts, smooth interactions, and maintainable component code.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the Oxlint configuration
+- Pixel-focused desktop, tablet, and mobile layouts
+- Responsive navigation and page sections
+- Interactive service, FAQ, testimonial, and authentication components
+- Reusable React components
+- Tailwind CSS styling
+- Optimized WebP image assets
+- Custom favicon using the Inforisen logo
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Tech Stack
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS
+- Oxlint
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 20 or later
+- npm
+
+### Installation
+
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Development
+
+```bash
+npm run dev
+```
+
+Open the local URL shown by Vite in your browser.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```text
+public/
+  assets/       Image and icon assets
+  favicon.svg   Legacy favicon asset
+  inforisen-logo.webp
+src/
+  components/   Page sections and reusable UI components
+  App.tsx       Main application composition
+  index.css     Global and Tailwind styles
+  main.tsx      Application entry point
+```
+
+## Design Reference
+
+[Figma design](http://figma.com/design/NIChZk7n6C3YJSTqZdv4od/inforisen-frontend-tast---intern-?node-id=1-9521&t=EC4AQN4JFi7jggJ6-11&desktop-link-click-timestamp=1796798098563&desktop-ul-exp-bucket=po)
+
+## Submission Details
+
+- Live Website: Add the deployed Vercel or Netlify URL here
+- GitHub: https://github.com/taher-dev/inforisen-task
+- Submission Email: dev@inforisen.com
+
+## Evaluation Focus
+
+- Design accuracy and pixel-perfect implementation
+- Responsive behavior across mobile, tablet, and desktop
+- Animation and interaction quality
+- Code organization and maintainability
+- Overall user experience
+
+## License
+
+This project is created for the Inforisen Frontend Developer Intern recruitment task.
