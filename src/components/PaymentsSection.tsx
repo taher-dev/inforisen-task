@@ -48,70 +48,70 @@ const PAY_STATION_TILES: PaymentTile[] = [
   {
     id: 'ps-rocket',
     name: 'Rocket',
-    src: '/assets/af81a86a6169e05f.png',
+    src: '/assets/af81a86a6169e05f.webp',
     boxClass: 'h-[40px] w-[66px] overflow-hidden',
     imgClass: 'absolute left-[0.08%] top-[-33.33%] h-[166.67%] w-full max-w-none',
   },
   {
     id: 'ps-upay',
     name: 'Upay',
-    src: '/assets/cdc0e3cb0a10aabd.png',
+    src: '/assets/cdc0e3cb0a10aabd.webp',
     boxClass: 'size-[55px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'ps-ok-wallet',
     name: 'OK Wallet',
-    src: '/assets/8291b8e9a8842d45.png',
+    src: '/assets/8291b8e9a8842d45.webp',
     boxClass: 'h-[50px] w-[76px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'ps-tap',
     name: 'tap',
-    src: '/assets/7fed8093ef24b5e1.png',
+    src: '/assets/7fed8093ef24b5e1.webp',
     boxClass: 'size-[50px] overflow-hidden',
     imgClass: 'absolute left-[-9.26%] top-[-8.72%] h-[116.51%] w-[395.83%] max-w-none',
   },
   {
     id: 'ps-islami-wallet',
     name: 'Islami Wallet',
-    src: '/assets/947558d3fc60bbb7.png',
+    src: '/assets/947558d3fc60bbb7.webp',
     boxClass: 'h-[50px] w-[70px] overflow-hidden rounded-[8px]',
     imgClass: 'absolute left-[-49.08%] top-[-19.47%] h-[154.32%] w-[196.81%] max-w-none',
   },
   {
     id: 'ps-cellfin',
     name: 'Cellfin',
-    src: '/assets/c4c8ac624ebbe52e.png',
+    src: '/assets/c4c8ac624ebbe52e.webp',
     boxClass: 'h-[45px] w-[92px] overflow-hidden rounded-[8px]',
     imgClass: 'size-full rounded-[8px] object-cover',
   },
   {
     id: 'ps-mtb',
     name: 'Mutual Trust Bank',
-    src: '/assets/da8ff15cfa5e3f80.png',
+    src: '/assets/da8ff15cfa5e3f80.webp',
     boxClass: 'h-[25px] w-[100px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'ps-citytouch',
     name: 'Citytouch',
-    src: '/assets/4f1f82c54ee63bee.png',
+    src: '/assets/4f1f82c54ee63bee.webp',
     boxClass: 'size-[60px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'ps-dmoney',
     name: 'Dmoney',
-    src: '/assets/bdd1b7279d348c07.png',
+    src: '/assets/bdd1b7279d348c07.webp',
     boxClass: 'h-[25px] w-[120px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'ps-mcash',
     name: 'MCash',
-    src: '/assets/98c48217ea13c58c.png',
+    src: '/assets/98c48217ea13c58c.webp',
     boxClass: 'h-[40px] w-[102px]',
     imgClass: 'size-full object-cover',
     brightFlash: true,
@@ -140,7 +140,7 @@ const EPS_TILES: PaymentTile[] = [
   {
     id: 'eps-nexus',
     name: 'Nexus Pay',
-    src: '/assets/0249eb432f46db00.png',
+    src: '/assets/0249eb432f46db00.webp',
     boxClass: 'h-[40px] w-[80px] overflow-hidden',
     imgClass: 'absolute left-[-11.99%] top-[-61.67%] h-[250%] w-[125%] max-w-none',
   },
@@ -153,14 +153,14 @@ const EPS_TILES: PaymentTile[] = [
   {
     id: 'eps-rocket',
     name: 'Rocket',
-    src: '/assets/af81a86a6169e05f.png',
+    src: '/assets/af81a86a6169e05f.webp',
     boxClass: 'h-[40px] w-[66px] overflow-hidden',
     imgClass: 'absolute left-[0.08%] top-[-33.33%] h-[166.67%] w-full max-w-none',
   },
   {
     id: 'eps-ok-wallet',
     name: 'OK Wallet',
-    src: '/assets/8291b8e9a8842d45.png',
+    src: '/assets/8291b8e9a8842d45.webp',
     boxClass: 'h-[50px] w-[76px]',
     imgClass: 'size-full object-cover',
   },
@@ -174,14 +174,14 @@ const EPS_TILES: PaymentTile[] = [
   {
     id: 'eps-tap',
     name: 'tap',
-    src: '/assets/7fed8093ef24b5e1.png',
+    src: '/assets/7fed8093ef24b5e1.webp',
     boxClass: 'size-[50px] overflow-hidden',
     imgClass: 'absolute left-[-9.26%] top-[-8.72%] h-[116.51%] w-[395.83%] max-w-none',
   },
   {
     id: 'eps-meghna-pay',
     name: 'Meghna Pay',
-    src: '/assets/99dc7b37c085a746.png',
+    src: '/assets/99dc7b37c085a746.webp',
     boxClass: 'size-[80px]',
     imgClass: 'size-full object-cover',
   },
@@ -194,21 +194,21 @@ const EPS_TILES: PaymentTile[] = [
   {
     id: 'eps-mcash',
     name: 'MCash',
-    src: '/assets/98c48217ea13c58c.png',
+    src: '/assets/98c48217ea13c58c.webp',
     boxClass: 'h-[40px] w-[102px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'eps-upay',
     name: 'Upay',
-    src: '/assets/cdc0e3cb0a10aabd.png',
+    src: '/assets/cdc0e3cb0a10aabd.webp',
     boxClass: 'size-[55px]',
     imgClass: 'size-full object-cover',
   },
   {
     id: 'eps-cellfin',
     name: 'Cellfin',
-    src: '/assets/c4c8ac624ebbe52e.png',
+    src: '/assets/c4c8ac624ebbe52e.webp',
     boxClass: 'h-[45px] w-[92px] overflow-hidden rounded-[8px]',
     imgClass: 'size-full rounded-[8px] object-cover',
   },
@@ -259,7 +259,7 @@ export function PaymentsSection() {
             <div className="absolute left-[calc(50%+0.5px)] top-[30px] h-[57px] w-[183px] -translate-x-1/2 overflow-hidden">
               <img
                 alt="Pay Station"
-                src="/assets/ab8646966796747b.png"
+                src="/assets/ab8646966796747b.webp"
                 className="pointer-events-none absolute left-[-56.77%] top-[-31.58%] h-[601.75%] w-[766%] max-w-none"
               />
             </div>
@@ -293,7 +293,7 @@ export function PaymentsSection() {
             <div className="flex h-[108px] w-[200px] items-center justify-center rounded-[16px] bg-black">
               <img
                 alt="EPS"
-                src="/assets/5ad2fc6e0b511eb1.png"
+                src="/assets/5ad2fc6e0b511eb1.webp"
                 className="h-[108px] w-[178px] object-contain"
               />
             </div>

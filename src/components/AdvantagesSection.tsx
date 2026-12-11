@@ -97,7 +97,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[60px]">
         <img
           alt=""
-          src="/assets/c3dbc2f04f288672.png"
+          src="/assets/c3dbc2f04f288672.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -113,7 +113,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative h-[80px] w-[73px]">
         <img
           alt=""
-          src="/assets/da66c878aadb40b8.png"
+          src="/assets/da66c878aadb40b8.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -129,7 +129,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[60px]">
         <img
           alt=""
-          src="/assets/27c18f26feac16ac.png"
+          src="/assets/27c18f26feac16ac.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -145,7 +145,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[50px]">
         <img
           alt=""
-          src="/assets/4e5ee1cc3746e51e.png"
+          src="/assets/4e5ee1cc3746e51e.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -161,7 +161,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative size-[70px]">
         <img
           alt=""
-          src="/assets/eca4a6a7ddcd8aef.png"
+          src="/assets/eca4a6a7ddcd8aef.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>
@@ -177,7 +177,7 @@ const ADVANTAGE_CARDS: AdvantageItem[] = [
       <div className="relative h-[90px] w-[80px]">
         <img
           alt=""
-          src="/assets/b3fec6f90ec5340a.png"
+          src="/assets/b3fec6f90ec5340a.webp"
           className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
         />
       </div>

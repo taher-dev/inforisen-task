@@ -95,7 +95,7 @@ export function GlowButton({
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 rounded-[12px] bg-top-left opacity-40 mix-blend-plus-lighter"
         style={{
-          backgroundImage: 'url("/assets/ef2e9eb9be411c98.png")',
+          backgroundImage: 'url("/assets/ef2e9eb9be411c98.webp")',
           backgroundSize: '307.2px 307.2px',
         }}
       />
@@ -141,7 +141,7 @@ export function OutlineButton({
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 rounded-[12px] bg-top-left opacity-40 mix-blend-plus-lighter"
         style={{
-          backgroundImage: 'url("/assets/ef2e9eb9be411c98.png")',
+          backgroundImage: 'url("/assets/ef2e9eb9be411c98.webp")',
           backgroundSize: '307.2px 307.2px',
         }}
       />
@@ -181,7 +181,7 @@ export function AuthModal({ mode, onClose, onSwitchMode }: AuthModalProps) {
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-[460px] rounded-[20px] border border-[#8f542e] bg-[#161314] p-7 shadow-[0_24px_80px_rgba(255,138,61,0.18)]"
+        className="relative w-full max-w-[480px] rounded-[20px] border border-[#8f542e] bg-[#161314] p-7 shadow-[0_24px_80px_rgba(255,138,61,0.18)]"
         onClick={(e) => e.stopPropagation()}
       >
         <button

@@ -14,7 +14,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 0,
     name: 'Emily',
     role: 'Social Media Influencer',
-    avatarSrc: '/assets/f38a6b693a901457.png',
+    avatarSrc: '/assets/f38a6b693a901457.webp',
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -22,7 +22,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 1,
     name: 'Zin Min Khant',
     role: 'Business Owner',
-    avatarSrc: '/assets/f38a6b693a901457.png',
+    avatarSrc: '/assets/f38a6b693a901457.webp',
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -30,7 +30,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 2,
     name: 'Emily',
     role: 'Social Media Influencer',
-    avatarSrc: '/assets/097afa946fc47d78.png',
+    avatarSrc: '/assets/097afa946fc47d78.webp',
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -38,7 +38,7 @@ const TESTIMONIALS: Testimonial[] = [
     id: 3,
     name: 'Zin Min Khant',
     role: 'Business Owner',
-    avatarSrc: '/assets/2f83d371921240fa.png',
+    avatarSrc: '/assets/2f83d371921240fa.webp',
     quote:
       "I've been using inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
   },
@@ -80,7 +80,7 @@ function TestimonialCard({
             />
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.png"
+              src="/assets/eb2e2ee95c17474f.webp"
               className="size-full rounded-[20px] object-cover opacity-20 mix-blend-overlay"
             />
           </div>

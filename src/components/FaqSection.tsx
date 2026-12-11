@@ -79,7 +79,7 @@ export function FaqSection({ onContactUs }: FaqSectionProps) {
           <div className="relative size-full overflow-hidden">
             <img
               alt=""
-              src="/assets/419b324e527dd859.png"
+              src="/assets/419b324e527dd859.webp"
               className="size-full object-cover object-center lg:absolute lg:left-[-8.03%] lg:top-[-39.76%] lg:h-[171.09%] lg:w-[138.61%] lg:max-w-none"
             />
             <div className="absolute inset-0 bg-[#000000d9]" />

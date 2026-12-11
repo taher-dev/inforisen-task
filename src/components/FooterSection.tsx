@@ -6,37 +6,37 @@ const SOCIAL_LINKS = [
   {
     name: 'Facebook',
     href: '#home',
-    src: '/assets/70e1affccbad5f8d.png',
+    src: '/assets/70e1affccbad5f8d.webp',
     imgClass: 'left-[-16.67%] top-[-16.67%] size-[133.33%]',
   },
   {
     name: 'Instagram',
     href: '#home',
-    src: '/assets/042e089baccdf80f.png',
+    src: '/assets/042e089baccdf80f.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'LinkedIn',
     href: '#home',
-    src: '/assets/192fa5f1f537afb4.png',
+    src: '/assets/192fa5f1f537afb4.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'X (Twitter)',
     href: '#home',
-    src: '/assets/8b8f88f5314d778f.png',
+    src: '/assets/8b8f88f5314d778f.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'TikTok',
     href: '#home',
-    src: '/assets/51a334c0f3b69210.png',
+    src: '/assets/51a334c0f3b69210.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
   {
     name: 'Telegram',
     href: '#home',
-    src: '/assets/0c2cd74b700ce476.png',
+    src: '/assets/0c2cd74b700ce476.webp',
     imgClass: 'left-[-12.5%] top-[-12.5%] size-[125%]',
   },
 ];

@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { label: 'API', href: '#features' },
   { label: 'About Us', href: '#about' },
   { label: 'Contact Us', href: '#contact' },
-  { label: 'Blog', href: '#blog' },
+  { label: 'Blog', href: '#blogs' },
 ];
 
 export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps) {
@@ -78,7 +78,7 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
                 <div className="relative h-[32px] w-[62px] overflow-hidden">
                   <img
                     alt=""
-                    src="/assets/4bf3a17ac057487c.png"
+                    src="/assets/4bf3a17ac057487c.webp"
                     className="absolute left-0 top-[-136.3%] h-[346.67%] w-full max-w-none"
                   />
                 </div>
@@ -93,7 +93,7 @@ export function Header({ isLightMode, onToggleTheme, onOpenSignUp }: HeaderProps
               <div className="absolute inset-[-17.12%_-34.25%_-51.37%_-34.25%]">
                 <img
                   alt=""
-                  src="/assets/f2e7196905553586.png"
+                  src="/assets/f2e7196905553586.webp"
                   className="block size-full max-w-none"
                   width={47.179}
                   height={47.179}

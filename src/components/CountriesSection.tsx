@@ -45,10 +45,10 @@ const COUNTRY_ITEMS: CountryItem[] = [
 ];
 
 const COUNTRY_FLAGS = [
-  { name: 'USA', src: '/assets/1be2845cd8f04262.png' },
-  { name: 'India', src: '/assets/60fcbb47da507fbc.png' },
-  { name: 'Bangladesh', src: '/assets/6b847ba9061738d8.png' },
-  { name: 'UK', src: '/assets/76de7a35ffd934ce.png' },
+  { name: 'USA', src: '/assets/1be2845cd8f04262.webp' },
+  { name: 'India', src: '/assets/60fcbb47da507fbc.webp' },
+  { name: 'Bangladesh', src: '/assets/6b847ba9061738d8.webp' },
+  { name: 'UK', src: '/assets/76de7a35ffd934ce.webp' },
 ];
 
 const TIMELINE_WIDTH = 1400;

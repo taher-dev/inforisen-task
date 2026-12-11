@@ -16,7 +16,7 @@ const ORBIT_BADGES: OrbitBadge[] = [
   {
     name: 'Nexus Pay',
     containerClass: 'left-[659px] top-[180px]',
-    iconSrc: '/assets/2e50b36e532f0ca2.png',
+    iconSrc: '/assets/2e50b36e532f0ca2.webp',
     iconClass: 'left-[15px] top-[15px] size-[50px] object-cover',
   },
   {
@@ -46,7 +46,7 @@ const ORBIT_BADGES: OrbitBadge[] = [
   {
     name: 'Upay',
     containerClass: 'left-[1216px] top-[353px]',
-    iconSrc: '/assets/cdc0e3cb0a10aabd.png',
+    iconSrc: '/assets/cdc0e3cb0a10aabd.webp',
     iconClass: 'left-[15px] top-[15px] size-[50px] object-cover',
   },
   {

@@ -23,7 +23,7 @@ const BLOG_POSTS: BlogPost[] = [
       "In today's digital age, Social Media Marketing (SMM) is a fundamental part of any marketing strategy. A Social Media Marketing panel (SMM Panel) is an automated platform where brands, creators, and agencies purchase targeted social proof and engagement services at wholesale rates.",
       'With algorithmic feeds favoring early interaction velocity, creators and businesses use reliable SMM panels alongside quality content to accelerate reach across Instagram, YouTube, TikTok, and Facebook.',
     ],
-    imageSrc: '/assets/ee6e6ac7cbad92db.png',
+    imageSrc: '/assets/ee6e6ac7cbad92db.webp',
   },
   {
     id: 'tiktok-smm-thailand',
@@ -36,7 +36,7 @@ const BLOG_POSTS: BlogPost[] = [
       'Welcome to the most complete guide on TikTok SMM Panels! If you want to improve your TikTok presence, gain more followers, likes, views, and comments, choosing a direct wholesale provider with stable retention and drip-feed delivery makes all the difference.',
       'Inforisen supports instant funding, transparent per-1K pricing starting at $0.01, and REST API automation for resellers scaling TikTok growth campaigns.',
     ],
-    imageSrc: '/assets/89154d2a920cf7e6.png',
+    imageSrc: '/assets/89154d2a920cf7e6.webp',
   },
   {
     id: 'facebook-smm-bangladesh',
@@ -50,7 +50,7 @@ const BLOG_POSTS: BlogPost[] = [
       'Are you struggling to make your Facebook posts viral? A Facebook SMM panel might be your secret weapon! From page likes and followers to post reactions and live stream views, local creators and e-commerce sellers rely on fast, affordable delivery.',
       'With direct support for bKash, Nagad, Rocket, and Upay, Bangladeshi resellers and agencies can fund accounts instantly and launch Facebook campaigns without payment friction.',
     ],
-    imageSrc: '/assets/1ff5d56dae2ae2af.png',
+    imageSrc: '/assets/1ff5d56dae2ae2af.webp',
   },
 ];
 

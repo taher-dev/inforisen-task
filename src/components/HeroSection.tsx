@@ -8,32 +8,32 @@ interface HeroSectionProps {
 const HERO_SOCIAL_ICONS = [
   {
     name: 'Facebook',
-    src: '/assets/0b047010dc2cf6c3.png',
+    src: '/assets/0b047010dc2cf6c3.webp',
     posClass: 'left-[25.21%] right-[63.84%] aspect-[234/234]',
   },
   {
     name: 'Instagram',
-    src: '/assets/01dbc462f44f0dbe.png',
+    src: '/assets/01dbc462f44f0dbe.webp',
     posClass: 'left-[36.16%] right-[53.01%] aspect-[230/234]',
   },
   {
     name: 'LinkedIn',
-    src: '/assets/18a62d263198b95c.png',
+    src: '/assets/18a62d263198b95c.webp',
     posClass: 'left-[46.99%] right-[42.05%] aspect-[234/234]',
   },
   {
     name: 'Spotify',
-    src: '/assets/448ad1408e15aa95.png',
+    src: '/assets/448ad1408e15aa95.webp',
     posClass: 'left-[57.95%] right-[30.96%] aspect-[234/231]',
   },
   {
     name: 'Telegram',
-    src: '/assets/5533f7f3f89b9804.png',
+    src: '/assets/5533f7f3f89b9804.webp',
     posClass: 'left-[69.04%] right-[20.14%] aspect-[230/234]',
   },
   {
     name: 'TikTok',
-    src: '/assets/34ada6fd93b5e601.png',
+    src: '/assets/34ada6fd93b5e601.webp',
     posClass: 'left-[79.86%] right-[9.32%] aspect-[230/234]',
   },
 ];
@@ -147,7 +147,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                   >
                     <img
                       alt=""
-                      src="/assets/36370cde5cc603ad.png"
+                      src="/assets/36370cde5cc603ad.webp"
                       className="pointer-events-none absolute inset-0 size-full max-w-none object-bottom"
                     />
                   </div>
@@ -161,7 +161,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                 >
                   <img
                     alt="Inforisen growth specialist"
-                    src="/assets/415d54b37e1afd42.png"
+                    src="/assets/415d54b37e1afd42.webp"
                     className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                   />
                 </div>
@@ -176,7 +176,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                       <div className="pointer-events-none absolute inset-0 overflow-hidden">
                         <img
                           alt="Analytics dashboard card"
-                          src="/assets/8727a7ce38da16c7.png"
+                          src="/assets/8727a7ce38da16c7.webp"
                           className="absolute left-[-13.84%] top-[-13.91%] h-[123.65%] w-[133.93%] max-w-none"
                         />
                       </div>
@@ -189,7 +189,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                   <div className="pointer-events-none absolute inset-0 overflow-hidden">
                     <img
                       alt=""
-                      src="/assets/415d54b37e1afd42.png"
+                      src="/assets/415d54b37e1afd42.webp"
                       className="absolute left-0 top-0 h-[127.29%] w-full max-w-none"
                     />
                   </div>
@@ -202,7 +202,7 @@ export function HeroSection({ onOpenSignIn, onOpenSignUp }: HeroSectionProps) {
                 >
                   <img
                     alt="3D growth chart"
-                    src="/assets/cd96bd6d1e011bd7.png"
+                    src="/assets/cd96bd6d1e011bd7.webp"
                     className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                   />
                 </div>

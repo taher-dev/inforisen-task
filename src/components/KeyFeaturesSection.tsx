@@ -15,7 +15,7 @@ const FEATURE_CARDS: FeatureCard[] = [
     title: 'API Integration',
     description:
       'Our SMM panel API runs on REST with JSON response, free for all accounts, no separate signup needed. Resellers and developers can place orders, check live order status, pull the full service list, manage refills, cancel orders, and check account balance, all programmatically. Connect once and automate everything from a single integration.',
-    iconSrc: '/assets/52a8a38b85ec1e67.png',
+    iconSrc: '/assets/52a8a38b85ec1e67.webp',
     iconClass: 'size-[80px]',
   },
   {
@@ -23,7 +23,7 @@ const FEATURE_CARDS: FeatureCard[] = [
     title: 'Mass Order',
     description:
       'Stop placing orders one by one. With mass ordering, you submit everything in a single go, multiple links, multiple platforms, and no volume limit. Every mass order runs at wholesale pricing, so the bigger your campaign. The more you order, the more you save.',
-    iconSrc: '/assets/93fb85f831ba36fc.png',
+    iconSrc: '/assets/93fb85f831ba36fc.webp',
     iconClass: 'size-[70px]',
   },
   {
@@ -31,7 +31,7 @@ const FEATURE_CARDS: FeatureCard[] = [
     title: 'Drip Feed System',
     description:
       'Our panel automatically detects order size and delivers gradually, with no manual setup needed. Larger orders trigger drip feed by default, spreading delivery over time so growth looks natural and avoids sudden spikes that could flag your account. Available across most services on the panel.',
-    iconSrc: '/assets/db3d9d9fc04c58ec.png',
+    iconSrc: '/assets/db3d9d9fc04c58ec.webp',
     iconClass: 'h-[71px] w-[80px]',
   },
 ];

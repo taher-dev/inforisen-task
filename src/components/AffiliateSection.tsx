@@ -126,7 +126,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
                 >
                   <img
                     alt=""
-                    src="/assets/415d54b37e1afd42.png"
+                    src="/assets/415d54b37e1afd42.webp"
                     className="pointer-events-none absolute left-0 top-0 h-[100.05%] w-full max-w-none"
                   />
                 </div>
@@ -139,7 +139,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
               >
                 <img
                   alt="Affiliate partner"
-                  src="/assets/415d54b37e1afd42.png"
+                  src="/assets/415d54b37e1afd42.webp"
                   className="absolute left-0 top-0 h-[100.05%] w-full max-w-none"
                 />
               </div>
@@ -151,7 +151,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
               >
                 <img
                   alt="Child panel interface"
-                  src="/assets/0a2e4ee3fcef82a6.png"
+                  src="/assets/0a2e4ee3fcef82a6.webp"
                   className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                 />
               </div>
@@ -165,7 +165,7 @@ export function AffiliateSection({ onOpenSignUp }: AffiliateSectionProps) {
                   <div className="relative size-[223px]">
                     <img
                       alt="Affiliate network"
-                      src="/assets/7f04cdfc0cea15e5.png"
+                      src="/assets/7f04cdfc0cea15e5.webp"
                       className="pointer-events-none absolute inset-0 size-full max-w-none object-cover"
                     />
                   </div>

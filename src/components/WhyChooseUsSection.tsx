@@ -42,7 +42,7 @@ export function WhyChooseUsSection() {
           >
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.png"
+              src="/assets/eb2e2ee95c17474f.webp"
               className="pointer-events-none absolute inset-0 size-full rounded-[20px] object-cover opacity-5 mix-blend-overlay"
             />
             <div className="pointer-events-none absolute left-[-141.58px] top-[15.45px] flex h-[363.094px] w-[408.946px] items-center justify-center">
@@ -85,7 +85,7 @@ export function WhyChooseUsSection() {
           >
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.png"
+              src="/assets/eb2e2ee95c17474f.webp"
               className="pointer-events-none absolute inset-0 size-full rounded-[20px] object-cover opacity-5 mix-blend-overlay"
             />
             <div className="pointer-events-none absolute left-1/2 top-[32px] flex h-[460px] w-[88px] -translate-x-1/2 items-center justify-center">
@@ -124,7 +124,7 @@ export function WhyChooseUsSection() {
           >
             <img
               alt=""
-              src="/assets/eb2e2ee95c17474f.png"
+              src="/assets/eb2e2ee95c17474f.webp"
               className="pointer-events-none absolute inset-0 size-full rounded-[20px] object-cover opacity-5 mix-blend-overlay"
             />
             <div className="pointer-events-none absolute left-[177.69px] top-[15.45px] flex h-[363.094px] w-[408.946px] items-center justify-center">
